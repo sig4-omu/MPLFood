@@ -1,0 +1,844 @@
+[
+  {
+    "recipe_id": "recipe_01",
+    "basis": "official recipe ratio at half scale; captured oil mass 6.0 g",
+    "confidence": "recipe_ratio+capture_exception",
+    "source_url": "https://www.kurashiru.com/recipes/82b3201b-29f4-4db9-9fbb-82a1ce16d247",
+    "components": [
+      {
+        "component": "water",
+        "weight": 100.0,
+        "food_code": null
+      },
+      {
+        "component": "soy_sauce",
+        "weight": 18.0,
+        "food_code": "17007"
+      },
+      {
+        "component": "cooking_sake",
+        "weight": 15.0,
+        "food_code": "16001"
+      },
+      {
+        "component": "mirin",
+        "weight": 18.0,
+        "food_code": "16025"
+      },
+      {
+        "component": "granulated_dashi",
+        "weight": 2.25,
+        "food_code": "17028"
+      },
+      {
+        "component": "sugar",
+        "weight": 9.0,
+        "food_code": "03003"
+      },
+      {
+        "component": "vegetable_oil",
+        "weight": 6.0,
+        "food_code": "14006"
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_02",
+    "basis": "official recipe ratio",
+    "confidence": "recipe_ratio",
+    "source_url": "https://www.kurashiru.com/recipes/047ed0ac-4b77-4cfe-b127-61da47a7df37",
+    "components": [
+      {
+        "component": "water",
+        "weight": 250.0,
+        "food_code": null
+      },
+      {
+        "component": "cooking_sake",
+        "weight": 45.0,
+        "food_code": "16001"
+      },
+      {
+        "component": "sugar",
+        "weight": 18.0,
+        "food_code": "03003"
+      },
+      {
+        "component": "vinegar",
+        "weight": 30.0,
+        "food_code": "17016"
+      },
+      {
+        "component": "mirin",
+        "weight": 36.0,
+        "food_code": "16025"
+      },
+      {
+        "component": "soy_sauce",
+        "weight": 27.0,
+        "food_code": "17007"
+      },
+      {
+        "component": "vegetable_oil",
+        "weight": 12.0,
+        "food_code": "14006"
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_03",
+    "basis": "official recipe ratio; unspecified salt and pepper omitted",
+    "confidence": "recipe_ratio",
+    "source_url": "https://www.kurashiru.com/recipes/00179a0b-771d-4f89-a680-67fbcf4027d1",
+    "components": [
+      {
+        "component": "cake_flour",
+        "weight": 3.0,
+        "food_code": "01015"
+      },
+      {
+        "component": "cooking_sake",
+        "weight": 15.0,
+        "food_code": "16001"
+      },
+      {
+        "component": "soy_sauce",
+        "weight": 9.0,
+        "food_code": "17007"
+      },
+      {
+        "component": "oyster_sauce",
+        "weight": 9.0,
+        "food_code": "17031"
+      },
+      {
+        "component": "chicken_stock_powder",
+        "weight": 2.5,
+        "food_code": "17093"
+      },
+      {
+        "component": "vegetable_oil",
+        "weight": 6.0,
+        "food_code": "14006"
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_04",
+    "basis": "official recipe ratio; unquantified garnish omitted",
+    "confidence": "recipe_ratio+foodcode_proxy",
+    "source_url": "https://www.kurashiru.com/recipes/91e8ac70-390a-4c97-a56e-03344970962f",
+    "components": [
+      {
+        "component": "mixed_miso",
+        "weight": 18.0,
+        "food_code": "17045",
+        "note": "proxy for mixed miso; closest available rice-miso entry"
+      },
+      {
+        "component": "cooking_sake",
+        "weight": 15.0,
+        "food_code": "16001"
+      },
+      {
+        "component": "soy_sauce",
+        "weight": 6.0,
+        "food_code": "17007"
+      },
+      {
+        "component": "sugar",
+        "weight": 3.0,
+        "food_code": "03003"
+      },
+      {
+        "component": "vegetable_oil",
+        "weight": 12.0,
+        "food_code": "14006"
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_05",
+    "basis": "official recipe ratio",
+    "confidence": "recipe_ratio",
+    "source_url": "https://delishkitchen.tv/recipes/197454848734527892",
+    "components": [
+      {
+        "component": "salt",
+        "weight": 1.666667,
+        "food_code": "17012"
+      },
+      {
+        "component": "mayonnaise",
+        "weight": 30.0,
+        "food_code": "17042"
+      },
+      {
+        "component": "sugar",
+        "weight": 1.5,
+        "food_code": "03003"
+      },
+      {
+        "component": "vinegar",
+        "weight": 5.0,
+        "food_code": "17016"
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_06",
+    "basis": "official recipe ratio; rice-cooking water excluded",
+    "confidence": "recipe_ratio",
+    "source_url": "https://delishkitchen.tv/recipes/133880612342727041",
+    "components": [
+      {
+        "component": "cooking_sake",
+        "weight": 15.0,
+        "food_code": "16001"
+      },
+      {
+        "component": "soy_sauce_chicken",
+        "weight": 6.0,
+        "food_code": "17007"
+      },
+      {
+        "component": "mirin",
+        "weight": 36.0,
+        "food_code": "16025"
+      },
+      {
+        "component": "salt",
+        "weight": 2.5,
+        "food_code": "17012"
+      },
+      {
+        "component": "soy_sauce_rice",
+        "weight": 18.0,
+        "food_code": "17007"
+      },
+      {
+        "component": "granulated_dashi",
+        "weight": 3.0,
+        "food_code": "17028"
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_07",
+    "basis": "official recipe ratio; unspecified pepper omitted",
+    "confidence": "recipe_ratio",
+    "source_url": "https://www.ichimasa.co.jp/recipes/recipe_item.asp?id=934",
+    "components": [
+      {
+        "component": "mayonnaise",
+        "weight": 10.0,
+        "food_code": "17042"
+      },
+      {
+        "component": "sesame_oil",
+        "weight": 12.0,
+        "food_code": "14002"
+      },
+      {
+        "component": "water",
+        "weight": 30.0,
+        "food_code": null
+      },
+      {
+        "component": "chicken_stock_powder",
+        "weight": 2.5,
+        "food_code": "17093"
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_08",
+    "basis": "official recipe ratio including simmering liquid",
+    "confidence": "recipe_ratio",
+    "source_url": "https://www.kikkoman.co.jp/homecook/search/recipe/00002600/",
+    "components": [
+      {
+        "component": "vegetable_oil",
+        "weight": 12.0,
+        "food_code": "14006"
+      },
+      {
+        "component": "soy_sauce",
+        "weight": 90.0,
+        "food_code": "17007"
+      },
+      {
+        "component": "mirin_simmer",
+        "weight": 90.0,
+        "food_code": "16025"
+      },
+      {
+        "component": "mirin_finish",
+        "weight": 36.0,
+        "food_code": "16025"
+      },
+      {
+        "component": "water",
+        "weight": 400.0,
+        "food_code": null
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_09",
+    "basis": "official recipe ratio including slurry water; unspecified pepper omitted",
+    "confidence": "recipe_ratio",
+    "source_url": "https://delishkitchen.tv/recipes/142104146898584051",
+    "components": [
+      {
+        "component": "garlic_paste",
+        "weight": 5.0,
+        "food_code": "17076",
+        "note": "actual capture used tube paste"
+      },
+      {
+        "component": "ginger_paste",
+        "weight": 5.0,
+        "food_code": "17069",
+        "note": "actual capture used tube paste"
+      },
+      {
+        "component": "vegetable_oil",
+        "weight": 12.0,
+        "food_code": "14006"
+      },
+      {
+        "component": "doubanjiang",
+        "weight": 2.5,
+        "food_code": "17004"
+      },
+      {
+        "component": "water",
+        "weight": 200.0,
+        "food_code": null
+      },
+      {
+        "component": "cooking_sake",
+        "weight": 15.0,
+        "food_code": "16001"
+      },
+      {
+        "component": "soy_sauce",
+        "weight": 36.0,
+        "food_code": "17007"
+      },
+      {
+        "component": "sugar",
+        "weight": 3.0,
+        "food_code": "03003"
+      },
+      {
+        "component": "salt",
+        "weight": 2.5,
+        "food_code": "17012"
+      },
+      {
+        "component": "sesame_oil",
+        "weight": 4.0,
+        "food_code": "14002"
+      },
+      {
+        "component": "potato_starch",
+        "weight": 6.0,
+        "food_code": "02034"
+      },
+      {
+        "component": "slurry_water",
+        "weight": 10.0,
+        "food_code": null
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_10",
+    "basis": "dataset rice; cooking water contributes no separate nutrient density",
+    "confidence": "recipe_ratio_no_nutrient",
+    "source_url": "https://delishkitchen.tv/recipes/516148300991169665",
+    "components": [
+      {
+        "component": "water",
+        "weight": 100.0,
+        "food_code": null
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_11",
+    "basis": "official recipe ratio; two unweighed pinches of salt omitted",
+    "confidence": "recipe_ratio",
+    "source_url": "https://delishkitchen.tv/recipes/201941840176349542",
+    "components": [
+      {
+        "component": "vegetable_oil",
+        "weight": 4.0,
+        "food_code": "14006"
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_12",
+    "basis": "official recipe ratio; unspecified salt and pepper omitted",
+    "confidence": "recipe_ratio",
+    "source_url": "https://delishkitchen.tv/recipes/212414313141372122",
+    "components": [
+      {
+        "component": "potato_starch",
+        "weight": 9.0,
+        "food_code": "02034"
+      },
+      {
+        "component": "vegetable_oil",
+        "weight": 6.0,
+        "food_code": "14006"
+      },
+      {
+        "component": "cooking_sake",
+        "weight": 7.5,
+        "food_code": "16001"
+      },
+      {
+        "component": "sugar",
+        "weight": 4.5,
+        "food_code": "03003"
+      },
+      {
+        "component": "vinegar",
+        "weight": 7.5,
+        "food_code": "17016"
+      },
+      {
+        "component": "soy_sauce",
+        "weight": 9.0,
+        "food_code": "17007"
+      },
+      {
+        "component": "ketchup",
+        "weight": 15.0,
+        "food_code": "17036"
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_13",
+    "basis": "official recipe ratio; pinches and unquantified toppings omitted",
+    "confidence": "recipe_ratio",
+    "source_url": "https://www.kurashiru.com/recipes/23c973f1-581e-4182-972b-a61f851a2bb8",
+    "components": [
+      {
+        "component": "sesame_oil",
+        "weight": 4.0,
+        "food_code": "14002"
+      },
+      {
+        "component": "chicken_stock_powder",
+        "weight": 2.5,
+        "food_code": "17093"
+      },
+      {
+        "component": "ponzu_soy",
+        "weight": 5.0,
+        "food_code": "17110"
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_14",
+    "basis": "official recipe ratio",
+    "confidence": "recipe_ratio",
+    "source_url": "https://park.ajinomoto.co.jp/recipe/card/708846/",
+    "components": [
+      {
+        "component": "sugar",
+        "weight": 9.0,
+        "food_code": "03003"
+      },
+      {
+        "component": "water",
+        "weight": 50.0,
+        "food_code": null
+      },
+      {
+        "component": "cooking_sake",
+        "weight": 30.0,
+        "food_code": "16001"
+      },
+      {
+        "component": "soy_sauce",
+        "weight": 18.0,
+        "food_code": "17007"
+      },
+      {
+        "component": "mirin",
+        "weight": 18.0,
+        "food_code": "16025"
+      },
+      {
+        "component": "granulated_dashi",
+        "weight": 3.0,
+        "food_code": "17028"
+      },
+      {
+        "component": "vegetable_oil",
+        "weight": 4.0,
+        "food_code": "14006"
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_15",
+    "basis": "official recipe ratio; unspecified salt and pepper omitted",
+    "confidence": "recipe_ratio+foodcode_proxy",
+    "source_url": "https://park.ajinomoto.co.jp/recipe/card/706007/",
+    "components": [
+      {
+        "component": "consomme",
+        "weight": 0.6625,
+        "food_code": "17027",
+        "note": "the food composition table has no consomme entry; 固形ブイヨン (17027) is used."
+      },
+      {
+        "component": "vinegar",
+        "weight": 15.0,
+        "food_code": "17016"
+      },
+      {
+        "component": "olive_oil",
+        "weight": 4.0,
+        "food_code": "14001"
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_16",
+    "basis": "official recipe ratio including simmering liquid",
+    "confidence": "recipe_ratio",
+    "source_url": "https://www.kikkoman.co.jp/homecook/search/recipe/00015475/",
+    "components": [
+      {
+        "component": "soy_sauce",
+        "weight": 36.0,
+        "food_code": "17007"
+      },
+      {
+        "component": "mirin",
+        "weight": 36.0,
+        "food_code": "16025"
+      },
+      {
+        "component": "sugar",
+        "weight": 4.5,
+        "food_code": "03003"
+      },
+      {
+        "component": "cooking_sake",
+        "weight": 50.0,
+        "food_code": "16001"
+      },
+      {
+        "component": "water",
+        "weight": 200.0,
+        "food_code": null
+      },
+      {
+        "component": "ginger_paste",
+        "weight": 5.0,
+        "food_code": "17069",
+        "note": "actual capture used tube paste"
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_17",
+    "basis": "official recipe ratio; unspecified salt and pepper omitted",
+    "confidence": "recipe_ratio+foodcode_proxy",
+    "source_url": "https://delishkitchen.tv/recipes/150620501335605747",
+    "components": [
+      {
+        "component": "olive_oil",
+        "weight": 36.0,
+        "food_code": "14001"
+      },
+      {
+        "component": "garlic_paste",
+        "weight": 5.0,
+        "food_code": "17076",
+        "note": "actual capture used tube paste"
+      },
+      {
+        "component": "consomme",
+        "weight": 3.975,
+        "food_code": "17027",
+        "note": "the food composition table has no consomme entry; 固形ブイヨン (17027) is used."
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_18",
+    "basis": "official recipe ratio; captured white sesame omission respected",
+    "confidence": "recipe_ratio",
+    "source_url": "https://www.kurashiru.com/recipes/a469930b-f98f-4413-822c-cf9c414d7314",
+    "components": [
+      {
+        "component": "cooking_sake",
+        "weight": 10.0,
+        "food_code": "16001"
+      },
+      {
+        "component": "sesame_oil",
+        "weight": 4.0,
+        "food_code": "14002"
+      },
+      {
+        "component": "mayonnaise",
+        "weight": 45.0,
+        "food_code": "17042"
+      },
+      {
+        "component": "sugar",
+        "weight": 3.0,
+        "food_code": "03003"
+      },
+      {
+        "component": "soy_sauce",
+        "weight": 12.0,
+        "food_code": "17007"
+      },
+      {
+        "component": "vinegar",
+        "weight": 10.0,
+        "food_code": "17016"
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_19",
+    "basis": "official recipe ratio; captured white sesame omission respected",
+    "confidence": "recipe_ratio",
+    "source_url": "https://www.kurashiru.com/recipes/edd92dfb-76f7-4a0d-a35e-17337c1e66d3",
+    "components": [
+      {
+        "component": "cooking_sake",
+        "weight": 15.0,
+        "food_code": "16001"
+      },
+      {
+        "component": "soy_sauce",
+        "weight": 18.0,
+        "food_code": "17007"
+      },
+      {
+        "component": "oyster_sauce",
+        "weight": 18.0,
+        "food_code": "17031"
+      },
+      {
+        "component": "mirin",
+        "weight": 18.0,
+        "food_code": "16025"
+      },
+      {
+        "component": "sugar",
+        "weight": 9.0,
+        "food_code": "03003"
+      },
+      {
+        "component": "sesame_oil",
+        "weight": 4.0,
+        "food_code": "14002"
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_20",
+    "basis": "official recipe ratio for curry sauce without rice",
+    "confidence": "recipe_ratio",
+    "source_url": "https://www.kurashiru.com/recipes/4afa40f9-5ca9-4a86-9125-f6dbe8326cb5",
+    "components": [
+      {
+        "component": "water",
+        "weight": 500.0,
+        "food_code": null
+      },
+      {
+        "component": "curry_roux",
+        "weight": 100.0,
+        "food_code": "17051"
+      },
+      {
+        "component": "ginger_paste",
+        "weight": 5.0,
+        "food_code": "17069",
+        "note": "actual capture used tube paste"
+      },
+      {
+        "component": "garlic_paste",
+        "weight": 5.0,
+        "food_code": "17076",
+        "note": "actual capture used tube paste"
+      },
+      {
+        "component": "vegetable_oil",
+        "weight": 12.0,
+        "food_code": "14006"
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_21",
+    "basis": "official vinegar:sugar ratio; captured salt omission respected",
+    "confidence": "recipe_ratio",
+    "source_url": "https://www.kurashiru.com/recipes/57770d0e-b22e-46d5-8bb1-c671e27974a3",
+    "components": [
+      {
+        "component": "vinegar",
+        "weight": 30.0,
+        "food_code": "17016"
+      },
+      {
+        "component": "sugar",
+        "weight": 9.0,
+        "food_code": "03003"
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_22",
+    "basis": "official dressing ratio; blanching salt excluded",
+    "confidence": "recipe_ratio",
+    "source_url": "https://www.kurashiru.com/recipes/33cf4969-4db6-4a89-984f-308795f50045",
+    "components": [
+      {
+        "component": "water",
+        "weight": 100.0,
+        "food_code": null
+      },
+      {
+        "component": "soy_sauce",
+        "weight": 12.0,
+        "food_code": "17007"
+      },
+      {
+        "component": "mirin",
+        "weight": 12.0,
+        "food_code": "16025"
+      },
+      {
+        "component": "granulated_dashi",
+        "weight": 3.0,
+        "food_code": "17028"
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_23",
+    "basis": "official recipe ratio; captured canned-liquid mass 39.4 g",
+    "confidence": "recipe_ratio+capture_exception+foodcode_proxy",
+    "source_url": "https://www.kurashiru.com/recipes/5ae9011f-2de9-4c12-b510-d11cf50b860b",
+    "components": [
+      {
+        "component": "mackerel_juice_proxy",
+        "weight": 39.4,
+        "food_code": "10164",
+        "note": "proxy for canned mackerel liquid"
+      },
+      {
+        "component": "garlic_paste",
+        "weight": 5.0,
+        "food_code": "17076",
+        "note": "actual capture used tube paste"
+      },
+      {
+        "component": "solid_bouillon",
+        "weight": 5.3,
+        "food_code": "17027",
+        "note": "the food composition table has no consomme entry; 固形ブイヨン (17027) is used."
+      },
+      {
+        "component": "olive_oil",
+        "weight": 12.0,
+        "food_code": "14001"
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_24",
+    "basis": "official A/B/C seasoning ratio; captured oil omission respected",
+    "confidence": "recipe_ratio",
+    "source_url": "https://park.ajinomoto.co.jp/recipe/card/702684/",
+    "components": [
+      {
+        "component": "cooking_sake_A",
+        "weight": 10.0,
+        "food_code": "16001"
+      },
+      {
+        "component": "soy_sauce_A",
+        "weight": 6.0,
+        "food_code": "17007"
+      },
+      {
+        "component": "potato_starch_A",
+        "weight": 3.0,
+        "food_code": "02034"
+      },
+      {
+        "component": "water_B",
+        "weight": 45.0,
+        "food_code": null
+      },
+      {
+        "component": "cooking_sake_B",
+        "weight": 15.0,
+        "food_code": "16001"
+      },
+      {
+        "component": "oyster_sauce_B",
+        "weight": 18.0,
+        "food_code": "17031"
+      },
+      {
+        "component": "soy_sauce_B",
+        "weight": 9.0,
+        "food_code": "17007"
+      },
+      {
+        "component": "chicken_stock_B",
+        "weight": 1.25,
+        "food_code": "17093"
+      },
+      {
+        "component": "potato_starch_C",
+        "weight": 3.0,
+        "food_code": "02034"
+      },
+      {
+        "component": "water_C",
+        "weight": 5.0,
+        "food_code": null
+      }
+    ]
+  },
+  {
+    "recipe_id": "recipe_25",
+    "basis": "official recipe ratio",
+    "confidence": "recipe_ratio",
+    "source_url": "https://park.ajinomoto.co.jp/recipe/card/800191/",
+    "components": [
+      {
+        "component": "sesame_oil",
+        "weight": 8.0,
+        "food_code": "14002"
+      },
+      {
+        "component": "chicken_stock_powder",
+        "weight": 5.0,
+        "food_code": "17093"
+      }
+    ]
+  }
+]

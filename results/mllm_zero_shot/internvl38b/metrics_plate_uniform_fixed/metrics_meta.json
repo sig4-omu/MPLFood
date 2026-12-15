@@ -1,0 +1,19 @@
+{
+  "consistency_axis": "plate",
+  "epsilon": 1e-08,
+  "excluded_by_condition_subset": {
+    "fixed/ingredient_only": 1304,
+    "fixed/ingredient_removed": 656,
+    "noisy/uniform_leftover": 1980
+  },
+  "filter_condition": "fixed",
+  "filter_subset": "uniform_leftover",
+  "min_plates_alias": 2,
+  "min_units": 2,
+  "missing_labels": 0,
+  "n_joined_after_filter": 2400,
+  "n_joined_before_filter": 6340,
+  "n_predictions_input": 6340,
+  "n_predictions_joined": 2400,
+  "std_ddof": 0
+}

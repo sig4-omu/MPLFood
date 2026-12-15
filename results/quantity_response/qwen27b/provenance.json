@@ -1,0 +1,65 @@
+{
+  "script": "benchmarks/mllm_zero_shot/scripts/plot_quantity_response.py",
+  "config_snapshot": null,
+  "python": "3.10.12",
+  "numpy": "1.26.4",
+  "matplotlib": "3.5.1",
+  "args": {
+    "predictions": "outputs/mllm_qwen27b/predictions.jsonl",
+    "labels": "configs/nutrition/camera_ready/labels_by_capture.jsonl",
+    "out_dir": "outputs/quantity_response/qwen27b",
+    "model": "Qwen/Qwen3.5-27B",
+    "condition": "fixed",
+    "subset": "uniform_leftover",
+    "priors": [
+      "no_prior",
+      "menu_only",
+      "volume_only",
+      "menu_volume"
+    ],
+    "levels": [
+      "025",
+      "050",
+      "075",
+      "100"
+    ],
+    "panel_a_prior": "no_prior",
+    "panel_b_prior": "menu_volume",
+    "bootstrap": 5000,
+    "seed": 0,
+    "expected_base": 600,
+    "expected_per_level": {
+      "025": 150,
+      "050": 150,
+      "075": 150,
+      "100": 150
+    }
+  },
+  "inputs": {
+    "predictions": {
+      "path": "outputs/mllm_qwen27b/predictions.jsonl",
+      "sha256": "dd6ea7c397664a4e5f4b635c353589cef393c9fbd49f9bcba4237dde13294166",
+      "bytes": 1789093
+    },
+    "labels": {
+      "path": "configs/nutrition/camera_ready/labels_by_capture.jsonl",
+      "sha256": "eb770a4a1d31847f0edffd87b86698e5b8c9de31e68133e85a46c8f374186ef2",
+      "bytes": 552626
+    }
+  },
+  "counts": {
+    "base_samples": 600,
+    "per_level": {
+      "025": 150,
+      "050": 150,
+      "075": 150,
+      "100": 150
+    },
+    "denominators": 150,
+    "joined_points": 2400
+  },
+  "outputs": [
+    "results/quantity_response/qwen27b/points_mass.csv",
+    "results/quantity_response/qwen27b/points_kcal.csv"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "n_folds": 5,
+  "level": "recipe",
+  "n_recipes": 25,
+  "basis": "mean remaining_calories_kcal of uniform_leftover 100% (full serving), stratified snake",
+  "deterministic": true,
+  "by_fold": {
+    "0": [
+      "recipe_08",
+      "recipe_13",
+      "recipe_18",
+      "recipe_19",
+      "recipe_21"
+    ],
+    "1": [
+      "recipe_05",
+      "recipe_06",
+      "recipe_12",
+      "recipe_17",
+      "recipe_23"
+    ],
+    "2": [
+      "recipe_04",
+      "recipe_10",
+      "recipe_20",
+      "recipe_24",
+      "recipe_25"
+    ],
+    "3": [
+      "recipe_02",
+      "recipe_03",
+      "recipe_09",
+      "recipe_11",
+      "recipe_22"
+    ],
+    "4": [
+      "recipe_01",
+      "recipe_07",
+      "recipe_14",
+      "recipe_15",
+      "recipe_16"
+    ]
+  },
+  "fold_kcal_sum": {
+    "0": 538.4,
+    "1": 524.9,
+    "2": 468.1,
+    "3": 472.7,
+    "4": 427.7
+  },
+  "by_recipe": {
+    "recipe_01": 4,
+    "recipe_02": 3,
+    "recipe_03": 3,
+    "recipe_04": 2,
+    "recipe_05": 1,
+    "recipe_06": 1,
+    "recipe_07": 4,
+    "recipe_08": 0,
+    "recipe_09": 3,
+    "recipe_10": 2,
+    "recipe_11": 3,
+    "recipe_12": 1,
+    "recipe_13": 0,
+    "recipe_14": 4,
+    "recipe_15": 4,
+    "recipe_16": 4,
+    "recipe_17": 1,
+    "recipe_18": 0,
+    "recipe_19": 0,
+    "recipe_20": 2,
+    "recipe_21": 0,
+    "recipe_22": 3,
+    "recipe_23": 1,
+    "recipe_24": 2,
+    "recipe_25": 2
+  },
+  "note": "Supervised settings: each fold holds out its recipes (including their ingredient_only captures)."
+}

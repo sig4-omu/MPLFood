@@ -1,0 +1,8 @@
+.git
+.cache/
+__pycache__/
+*.py[cod]
+data/
+outputs/
+third_party/
+*.log

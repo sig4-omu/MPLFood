@@ -1,0 +1,1041 @@
+{
+  "note": "Food codes of the weighed ingredients of each dish (targets; the labels use cooked_food_code) and the seasonings that were not weighed separately (seasonings_excluded; their residual mass is added to the labels with seasoning_recipe_ratio_spec.json).",
+  "recipes": {
+    "recipe_02": {
+      "targets": {
+        "chicken_thigh": {
+          "ingredient_id": "chicken_thigh",
+          "name": "鶏もも肉",
+          "food_code": "11221",
+          "cooked_food_code": "11223",
+          "food_name": null,
+          "cooked_food_name": null,
+          "raw_weight_g": 99.5
+        },
+        "daikon": {
+          "ingredient_id": "daikon",
+          "name": "大根",
+          "food_code": "06134",
+          "cooked_food_code": "06135",
+          "food_name": null,
+          "cooked_food_name": null,
+          "raw_weight_g": 112.0
+        },
+        "carrot": {
+          "ingredient_id": "carrot",
+          "name": "にんじん",
+          "food_code": "06214",
+          "cooked_food_code": "06215",
+          "food_name": null,
+          "cooked_food_name": null,
+          "raw_weight_g": 30.5
+        }
+      },
+      "seasonings_excluded": [
+        "cooking_sake",
+        "sugar",
+        "vinegar",
+        "mirin",
+        "soy_sauce",
+        "vegetable_oil"
+      ]
+    },
+    "recipe_03": {
+      "targets": {
+        "pork": {
+          "ingredient_id": "pork",
+          "name": "豚もも薄切り肉",
+          "food_code": "11130",
+          "cooked_food_code": "11132",
+          "food_name": null,
+          "cooked_food_name": null,
+          "raw_weight_g": 107.0
+        },
+        "cabbage": {
+          "ingredient_id": "cabbage",
+          "name": "キャベツ",
+          "food_code": "06061",
+          "cooked_food_code": "06333",
+          "food_name": null,
+          "cooked_food_name": null,
+          "raw_weight_g": null
+        },
+        "carrot": {
+          "ingredient_id": "carrot",
+          "name": "にんじん",
+          "food_code": "06214",
+          "cooked_food_code": "06345",
+          "food_name": null,
+          "cooked_food_name": null,
+          "raw_weight_g": 24.4
+        },
+        "bean_sprouts": {
+          "ingredient_id": "bean_sprouts",
+          "name": "もやし",
+          "food_code": "06291",
+          "cooked_food_code": "06292",
+          "food_name": null,
+          "cooked_food_name": null,
+          "raw_weight_g": null
+        },
+        "green_pepper": {
+          "ingredient_id": "green_pepper",
+          "name": "ピーマン",
+          "food_code": "06245",
+          "cooked_food_code": "06246",
+          "food_name": null,
+          "cooked_food_name": null,
+          "raw_weight_g": 24.6
+        }
+      },
+      "seasonings_excluded": [
+        "cake_flour",
+        "salt",
+        "black_pepper",
+        "cooking_sake",
+        "soy_sauce",
+        "oyster_sauce",
+        "chicken_stock_powder",
+        "vegetable_oil"
+      ]
+    },
+    "recipe_04": {
+      "targets": {
+        "pork": {
+          "ingredient_id": "pork",
+          "name": "豚もも薄切り肉",
+          "food_code": "11130",
+          "cooked_food_code": "11132",
+          "food_name": "ぶた [大型種肉] もも 脂身つき 生",
+          "cooked_food_name": "ぶた [大型種肉] もも 皮下脂肪なし 焼き",
+          "raw_weight_g": 129.5
+        },
+        "onion": {
+          "ingredient_id": "onion",
+          "name": "玉ねぎ",
+          "food_code": "06153",
+          "cooked_food_code": "06336",
+          "food_name": "たまねぎ りん茎 生",
+          "cooked_food_name": "たまねぎ りん茎 油いため",
+          "raw_weight_g": 75.5
+        }
+      },
+      "seasonings_excluded": [
+        "mixed_miso",
+        "cooking_sake",
+        "soy_sauce",
+        "sugar",
+        "vegetable_oil",
+        "green_onion"
+      ]
+    },
+    "recipe_05": {
+      "targets": {
+        "cabbage": {
+          "ingredient_id": "cabbage",
+          "name": "キャベツ",
+          "food_code": "06061",
+          "cooked_food_code": "06061",
+          "food_name": "キャベツ 結球葉 生",
+          "cooked_food_name": "キャベツ 結球葉 生",
+          "raw_weight_g": 137.5
+        },
+        "carrot": {
+          "ingredient_id": "carrot",
+          "name": "にんじん",
+          "food_code": "06214",
+          "cooked_food_code": "06214",
+          "food_name": "にんじん 根 皮むき 生",
+          "cooked_food_name": "にんじん 根 皮むき 生",
+          "raw_weight_g": 28.1
+        },
+        "ham": {
+          "ingredient_id": "ham",
+          "name": "ハム",
+          "food_code": "11176",
+          "cooked_food_code": "11176",
+          "food_name": "ぶた［ハム類］ロースハム",
+          "cooked_food_name": "ぶた［ハム類］ロースハム",
+          "raw_weight_g": 19.0
+        },
+        "corn": {
+          "ingredient_id": "corn",
+          "name": "コーン",
+          "food_code": "06180",
+          "cooked_food_code": "06180",
+          "food_name": "スイートコーン 缶詰",
+          "cooked_food_name": "スイートコーン 缶詰",
+          "raw_weight_g": 26.4
+        }
+      },
+      "seasonings_excluded": [
+        "salt",
+        "mayonnaise",
+        "sugar",
+        "rice_vinegar"
+      ]
+    },
+    "recipe_06": {
+      "targets": {
+        "rice": {
+          "ingredient_id": "rice",
+          "name": "米・ご飯",
+          "food_code": "01083",
+          "cooked_food_code": "01088",
+          "food_name": "こめ 水稲穀粒 精白米 うるち米",
+          "cooked_food_name": "こめ 水稲めし 精白米 うるち米",
+          "raw_weight_g": null
+        },
+        "chicken_thigh": {
+          "ingredient_id": "chicken_thigh",
+          "name": "鶏もも肉",
+          "food_code": "11221",
+          "cooked_food_code": "11223",
+          "food_name": "にわとり [若鶏肉] もも 皮つき 生",
+          "cooked_food_name": "にわとり [若鶏肉] もも 皮つき ゆで",
+          "raw_weight_g": null
+        },
+        "carrot": {
+          "ingredient_id": "carrot",
+          "name": "にんじん",
+          "food_code": "06214",
+          "cooked_food_code": "06215",
+          "food_name": "にんじん 根 皮むき 生",
+          "cooked_food_name": "にんじん 根 皮むき ゆで",
+          "raw_weight_g": null
+        },
+        "shimeji": {
+          "ingredient_id": "shimeji",
+          "name": "しめじ",
+          "food_code": "08016",
+          "cooked_food_code": "08017",
+          "food_name": "ぶなしめじ 生",
+          "cooked_food_name": "ぶなしめじ ゆで",
+          "raw_weight_g": null
+        },
+        "konjac": {
+          "ingredient_id": "konjac",
+          "name": "こんにゃく",
+          "food_code": "02003",
+          "cooked_food_code": "02003",
+          "food_name": "板こんにゃく 精粉こんにゃく",
+          "cooked_food_name": "板こんにゃく 精粉こんにゃく",
+          "raw_weight_g": 42.0
+        },
+        "fried_tofu": {
+          "ingredient_id": "fried_tofu",
+          "name": "油揚げ",
+          "food_code": "04084",
+          "cooked_food_code": "04086",
+          "food_name": "油揚げ 油抜き 生",
+          "cooked_food_name": "油揚げ 油抜き ゆで",
+          "raw_weight_g": 6.7
+        }
+      },
+      "seasonings_excluded": [
+        "cooking_sake",
+        "soy_sauce",
+        "mirin",
+        "salt",
+        "granulated_dashi"
+      ]
+    },
+    "recipe_07": {
+      "targets": {
+        "maitake": {
+          "ingredient_id": "maitake",
+          "name": "まいたけ",
+          "food_code": "08028",
+          "cooked_food_code": "08051",
+          "food_name": "まいたけ 生",
+          "cooked_food_name": "まいたけ 油いため",
+          "raw_weight_g": 53.0
+        },
+        "qing_geng_cai": {
+          "ingredient_id": "qing_geng_cai",
+          "name": "チンゲン菜",
+          "food_code": "06160",
+          "cooked_food_code": "06338",
+          "food_name": "チンゲンサイ 葉 生",
+          "cooked_food_name": "チンゲンサイ 葉 油いため",
+          "raw_weight_g": 86.5
+        },
+        "egg": {
+          "ingredient_id": "egg",
+          "name": "卵",
+          "food_code": "12004",
+          "cooked_food_code": "12005",
+          "food_name": "鶏卵 全卵 生",
+          "cooked_food_name": "鶏卵 全卵 ゆで",
+          "raw_weight_g": 56.3,
+          "note": "The food composition table has no fried-egg entry; the cooked code is 鶏卵 全卵 ゆで (12005)."
+        }
+      },
+      "seasonings_excluded": [
+        "mayonnaise",
+        "sesame_oil",
+        "water",
+        "chicken_stock_powder",
+        "coarse_black_pepper"
+      ]
+    },
+    "recipe_08": {
+      "targets": {
+        "chicken_thigh": {
+          "ingredient_id": "chicken_thigh",
+          "name": "鶏もも肉",
+          "food_code": "11221",
+          "cooked_food_code": "11223",
+          "food_name": "にわとり 若鶏肉 もも 皮つき 生",
+          "cooked_food_name": "にわとり 若鶏肉 もも 皮つき ゆで",
+          "raw_weight_g": null
+        },
+        "carrot": {
+          "ingredient_id": "carrot",
+          "name": "にんじん",
+          "food_code": "06214",
+          "cooked_food_code": "06215",
+          "food_name": "にんじん 根 皮むき 生",
+          "cooked_food_name": "にんじん 根 皮むき ゆで",
+          "raw_weight_g": null
+        },
+        "konjac": {
+          "ingredient_id": "konjac",
+          "name": "こんにゃく",
+          "food_code": "02003",
+          "cooked_food_code": "02003",
+          "food_name": "板こんにゃく 精粉こんにゃく",
+          "cooked_food_name": "板こんにゃく 精粉こんにゃく",
+          "raw_weight_g": null
+        },
+        "lotus_root": {
+          "ingredient_id": "lotus_root",
+          "name": "れんこん",
+          "food_code": "06317",
+          "cooked_food_code": "06318",
+          "food_name": "れんこん 根茎 生",
+          "cooked_food_name": "れんこん 根茎 ゆで",
+          "raw_weight_g": null
+        },
+        "burdock": {
+          "ingredient_id": "burdock",
+          "name": "ごぼう",
+          "food_code": "06084",
+          "cooked_food_code": "06085",
+          "food_name": "ごぼう 根 生",
+          "cooked_food_name": "ごぼう 根 ゆで",
+          "raw_weight_g": null
+        },
+        "bamboo_shoot": {
+          "ingredient_id": "bamboo_shoot",
+          "name": "たけのこ",
+          "food_code": "06151",
+          "cooked_food_code": "06151",
+          "food_name": "たけのこ 水煮缶詰",
+          "cooked_food_name": "たけのこ 水煮缶詰",
+          "raw_weight_g": null
+        },
+        "taro": {
+          "ingredient_id": "taro",
+          "name": "里芋",
+          "food_code": "02010",
+          "cooked_food_code": "02011",
+          "food_name": "さといも 球茎 生",
+          "cooked_food_name": "さといも 球茎 水煮",
+          "raw_weight_g": null
+        },
+        "snow_peas": {
+          "ingredient_id": "snow_peas",
+          "name": "絹さや",
+          "food_code": "06020",
+          "cooked_food_code": "06021",
+          "food_name": "さやえんどう 若ざや 生",
+          "cooked_food_name": "さやえんどう 若ざや ゆで",
+          "raw_weight_g": null
+        },
+        "shiitake": {
+          "ingredient_id": "shiitake",
+          "name": "しいたけ",
+          "food_code": "08039",
+          "cooked_food_code": "08040",
+          "food_name": "しいたけ 生しいたけ 菌床栽培 生",
+          "cooked_food_name": "しいたけ 生しいたけ 菌床栽培 ゆで",
+          "raw_weight_g": null
+        }
+      },
+      "seasonings_excluded": [
+        "vegetable_oil",
+        "soy_sauce",
+        "mirin_simmer",
+        "mirin_finish"
+      ]
+    },
+    "recipe_09": {
+      "targets": {
+        "ground_pork": {
+          "ingredient_id": "ground_pork",
+          "name": "豚ひき肉",
+          "food_code": "11163",
+          "cooked_food_code": "11280",
+          "food_name": "ぶた［ひき肉］生",
+          "cooked_food_name": "ぶた［ひき肉］焼き",
+          "raw_weight_g": null
+        },
+        "mung_bean_vermicelli": {
+          "ingredient_id": "mung_bean_vermicelli",
+          "name": "春雨",
+          "food_code": "02039",
+          "cooked_food_code": "02061",
+          "food_name": "緑豆はるさめ 乾",
+          "cooked_food_name": "緑豆はるさめ ゆで",
+          "raw_weight_g": 33.7
+        },
+        "garlic_chives": {
+          "ingredient_id": "garlic_chives",
+          "name": "にら",
+          "food_code": "06207",
+          "cooked_food_code": "06344",
+          "food_name": "にら 葉 生",
+          "cooked_food_name": "にら 葉 油いため",
+          "raw_weight_g": null
+        },
+        "long_negi": {
+          "ingredient_id": "long_negi",
+          "name": "長ねぎ",
+          "food_code": "06226",
+          "cooked_food_code": "06351",
+          "food_name": "根深ねぎ 葉 軟白 生",
+          "cooked_food_name": "根深ねぎ 葉 軟白 油いため",
+          "raw_weight_g": null
+        }
+      },
+      "seasonings_excluded": [
+        "garlic_paste",
+        "ginger_paste",
+        "doubanjiang",
+        "vegetable_oil",
+        "water",
+        "cooking_sake",
+        "soy_sauce",
+        "sugar",
+        "salt",
+        "mixed_pepper",
+        "sesame_oil",
+        "potato_starch"
+      ]
+    },
+    "recipe_10": {
+      "targets": {
+        "rice": {
+          "ingredient_id": "rice",
+          "name": "白米・ご飯",
+          "food_code": "01083",
+          "cooked_food_code": "01088",
+          "food_name": "こめ [水稲穀粒] 精白米 うるち米",
+          "cooked_food_name": "こめ [水稲めし] 精白米 うるち米",
+          "raw_weight_g": 77.5
+        }
+      },
+      "seasonings_excluded": [
+        "water"
+      ]
+    },
+    "recipe_11": {
+      "targets": {
+        "salmon_flesh": {
+          "ingredient_id": "salmon_flesh",
+          "name": "鮭の身",
+          "food_code": "10134",
+          "cooked_food_code": "10136",
+          "food_name": "魚介類/さけ・ます類/しろさけ/生",
+          "cooked_food_name": "魚介類/さけ・ます類/しろさけ/焼き",
+          "raw_weight_g": 200.0
+        },
+        "salmon_skin": {
+          "ingredient_id": "salmon_skin",
+          "name": "鮭の皮",
+          "food_code": "10134",
+          "cooked_food_code": "10136",
+          "food_name": "魚介類/さけ・ます類/しろさけ/生",
+          "cooked_food_name": "魚介類/さけ・ます類/しろさけ/焼き",
+          "raw_weight_g": null
+        }
+      },
+      "seasonings_excluded": [
+        "salt",
+        "vegetable_oil"
+      ]
+    },
+    "recipe_12": {
+      "targets": {
+        "chicken_tenderloin": {
+          "ingredient_id": "chicken_tenderloin",
+          "name": "ささみ",
+          "food_code": "11227",
+          "cooked_food_code": "11228",
+          "food_name": "にわとり [若鶏肉] ささ身 生",
+          "cooked_food_name": "にわとり [若鶏肉] ささ身 焼き",
+          "raw_weight_g": 125.3
+        },
+        "pumpkin": {
+          "ingredient_id": "pumpkin",
+          "name": "かぼちゃ",
+          "food_code": "06050",
+          "cooked_food_code": "06332",
+          "food_name": "かぼちゃ 冷凍",
+          "cooked_food_name": "西洋かぼちゃ 焼き",
+          "raw_weight_g": 86.9
+        },
+        "shimeji": {
+          "ingredient_id": "shimeji",
+          "name": "しめじ",
+          "food_code": "08016",
+          "cooked_food_code": "08046",
+          "food_name": "ぶなしめじ 生",
+          "cooked_food_name": "ぶなしめじ 油いため",
+          "raw_weight_g": 61.0
+        }
+      },
+      "seasonings_excluded": [
+        "potato_starch",
+        "salt",
+        "mixed_pepper",
+        "vegetable_oil",
+        "cooking_sake",
+        "sugar",
+        "rice_vinegar",
+        "soy_sauce",
+        "ketchup"
+      ]
+    },
+    "recipe_13": {
+      "targets": {
+        "eggplant": {
+          "ingredient_id": "eggplant",
+          "name": "なす",
+          "food_code": "06191",
+          "cooked_food_code": "06192",
+          "food_name": "なす 果実 生",
+          "cooked_food_name": "なす 果実 ゆで",
+          "raw_weight_g": 86.0
+        },
+        "canned_tuna": {
+          "ingredient_id": "canned_tuna",
+          "name": "ツナ油漬け・油切り後",
+          "food_code": "10263",
+          "cooked_food_code": "10263",
+          "food_name": "まぐろ類 缶詰 油漬 フレーク ライト",
+          "cooked_food_name": "まぐろ類 缶詰 油漬 フレーク ライト",
+          "raw_weight_g": 32.4
+        }
+      },
+      "seasonings_excluded": [
+        "seasoning_mix"
+      ]
+    },
+    "recipe_14": {
+      "targets": {
+        "beef": {
+          "ingredient_id": "beef",
+          "name": "牛肉",
+          "food_code": "11064",
+          "cooked_food_code": "11269",
+          "food_name": "輸入牛肉 かたロース 脂身つき 生",
+          "cooked_food_name": "輸入牛肉 リブロース 脂身つき ゆで",
+          "raw_weight_g": 97.8
+        },
+        "firm_tofu": {
+          "ingredient_id": "firm_tofu",
+          "name": "木綿豆腐",
+          "food_code": "04032",
+          "cooked_food_code": "04032",
+          "food_name": "木綿豆腐",
+          "cooked_food_name": "木綿豆腐",
+          "raw_weight_g": 93.0
+        },
+        "onion": {
+          "ingredient_id": "onion",
+          "name": "玉ねぎ",
+          "food_code": "06153",
+          "cooked_food_code": "06155",
+          "food_name": "たまねぎ りん茎 生",
+          "cooked_food_name": "たまねぎ りん茎 ゆで",
+          "raw_weight_g": 77.4
+        },
+        "shirataki": {
+          "ingredient_id": "shirataki",
+          "name": "しらたき",
+          "food_code": "02005",
+          "cooked_food_code": "02005",
+          "food_name": "しらたき",
+          "cooked_food_name": "しらたき",
+          "raw_weight_g": 53.1
+        }
+      },
+      "seasonings_excluded": []
+    },
+    "recipe_15": {
+      "targets": {
+        "mini_tomato": {
+          "ingredient_id": "mini_tomato",
+          "name": "ミニトマト",
+          "food_code": "06183",
+          "cooked_food_code": "06183",
+          "food_name": "ミニトマト 果実 生",
+          "cooked_food_name": "ミニトマト 果実 生",
+          "raw_weight_g": 19.4
+        },
+        "lettuce": {
+          "ingredient_id": "lettuce",
+          "name": "レタス",
+          "food_code": "06312",
+          "cooked_food_code": "06312",
+          "food_name": "レタス 土耕栽培 結球葉 生",
+          "cooked_food_name": "レタス 土耕栽培 結球葉 生",
+          "raw_weight_g": 29.5
+        }
+      },
+      "seasonings_excluded": [
+        "seasoning_mix"
+      ]
+    },
+    "recipe_16": {
+      "targets": {
+        "daikon": {
+          "ingredient_id": "daikon",
+          "name": "大根・皮むき",
+          "food_code": "06134",
+          "cooked_food_code": "06135",
+          "food_name": "だいこん 根 皮むき 生",
+          "cooked_food_name": "だいこん 根 皮むき ゆで",
+          "raw_weight_g": 97.0
+        },
+        "yellowtail": {
+          "ingredient_id": "yellowtail",
+          "name": "ぶり・熱湯処理後",
+          "food_code": "10241",
+          "cooked_food_code": "10242",
+          "food_name": "ぶり 成魚 生",
+          "cooked_food_name": "ぶり 成魚 焼き",
+          "raw_weight_g": 43.3
+        }
+      },
+      "seasonings_excluded": [
+        "seasoning_without_water",
+        "water"
+      ]
+    },
+    "recipe_17": {
+      "targets": {
+        "shrimp": {
+          "ingredient_id": "shrimp",
+          "name": "エビ（解凍後）",
+          "food_code": "10328",
+          "cooked_food_code": "10328",
+          "food_name": "＜えび・かに類＞（えび類） しばえび 生",
+          "cooked_food_name": "＜えび・かに類＞（えび類） しばえび 生",
+          "raw_weight_g": 24.6,
+          "note": "small shrimp (しばえび); the table has no cooked entry, so cooked_food_code equals food_code."
+        },
+        "scallop": {
+          "ingredient_id": "scallop",
+          "name": "貝・ホタテ（解凍後）",
+          "food_code": "10312",
+          "cooked_food_code": "10312",
+          "food_name": "＜貝類＞ほたてがい 水煮",
+          "cooked_food_name": "＜貝類＞ほたてがい 水煮",
+          "raw_weight_g": 7.9,
+          "note": "boiled scallop from a frozen seafood mix."
+        },
+        "squid": {
+          "ingredient_id": "squid",
+          "name": "イカ（解凍後）",
+          "food_code": "10342",
+          "cooked_food_code": "10342",
+          "food_name": "＜いか・たこ類＞（いか類） あかいか 生",
+          "cooked_food_name": "＜いか・たこ類＞（いか類） あかいか 生",
+          "raw_weight_g": 13.9,
+          "note": "frozen white squid (あかいか); the table has no cooked entry, so cooked_food_code equals food_code."
+        },
+        "cabbage": {
+          "ingredient_id": "cabbage",
+          "name": "キャベツ（ざく切り）",
+          "food_code": "06061",
+          "cooked_food_code": "06062",
+          "food_name": "キャベツ 結球葉 生",
+          "cooked_food_name": "キャベツ 結球葉 ゆで",
+          "raw_weight_g": 120.2
+        }
+      },
+      "seasonings_excluded": [
+        "olive_oil",
+        "consomme",
+        "salt_pepper"
+      ]
+    },
+    "recipe_18": {
+      "targets": {
+        "chicken_breast": {
+          "ingredient_id": "chicken_breast",
+          "name": "鶏むね肉",
+          "food_code": "11220",
+          "cooked_food_code": "11288",
+          "food_name": "＜鳥肉類＞にわとり [若鶏肉] むね 皮なし 生",
+          "cooked_food_name": "＜鳥肉類＞にわとり [若鶏肉] むね 皮なし 焼き",
+          "raw_weight_g": 114.5
+        },
+        "onion": {
+          "ingredient_id": "onion",
+          "name": "玉ねぎ",
+          "food_code": "06153",
+          "cooked_food_code": "06155",
+          "food_name": "たまねぎ りん茎 生",
+          "cooked_food_name": "たまねぎ りん茎 ゆで",
+          "raw_weight_g": 29.6
+        },
+        "carrot": {
+          "ingredient_id": "carrot",
+          "name": "にんじん",
+          "food_code": "06214",
+          "cooked_food_code": "06215",
+          "food_name": "にんじん 根 皮むき 生",
+          "cooked_food_name": "にんじん 根 皮むき ゆで",
+          "raw_weight_g": 26.5
+        },
+        "broccoli": {
+          "ingredient_id": "broccoli",
+          "name": "ブロッコリー",
+          "food_code": "06263",
+          "cooked_food_code": "06264",
+          "food_name": "ブロッコリー 花序 生",
+          "cooked_food_name": "ブロッコリー 花序 ゆで",
+          "raw_weight_g": 34.7
+        }
+      },
+      "seasonings_excluded": [
+        "mayonnaise",
+        "ground_sesame"
+      ]
+    },
+    "recipe_19": {
+      "targets": {
+        "sweet_potato": {
+          "ingredient_id": "sweet_potato",
+          "name": "さつまいも",
+          "food_code": "02006",
+          "cooked_food_code": "02008",
+          "food_name": "さつまいも 塊根 生",
+          "cooked_food_name": "＜いも類＞（さつまいも類）さつまいも 塊根 皮むき 焼き",
+          "raw_weight_g": 102.9
+        },
+        "pumpkin": {
+          "ingredient_id": "pumpkin",
+          "name": "かぼちゃ（解凍後）",
+          "food_code": "06050",
+          "cooked_food_code": "06332",
+          "food_name": "かぼちゃ 冷凍",
+          "cooked_food_name": "西洋かぼちゃ 焼き",
+          "raw_weight_g": 109.0
+        },
+        "broccoli": {
+          "ingredient_id": "broccoli",
+          "name": "ブロッコリー（解凍後）",
+          "food_code": "06263",
+          "cooked_food_code": "06264",
+          "food_name": "ブロッコリー 花序 生",
+          "cooked_food_name": "ブロッコリー 花序 ゆで",
+          "raw_weight_g": 55.3
+        },
+        "bacon": {
+          "ingredient_id": "bacon",
+          "name": "ベーコン",
+          "food_code": "11183",
+          "cooked_food_code": "11183",
+          "food_name": "＜畜肉類＞ぶた [ベーコン類] ベーコン",
+          "cooked_food_name": "＜畜肉類＞ぶた [ベーコン類] ベーコン",
+          "raw_weight_g": 40.3
+        },
+        "white_sesame": {
+          "ingredient_id": "white_sesame",
+          "name": "白いりごま",
+          "food_code": "05018",
+          "cooked_food_code": "05018",
+          "food_name": "ごま いり",
+          "cooked_food_name": "ごま いり",
+          "raw_weight_g": 0.0,
+          "excluded_from_gt": true,
+          "exclude_reason": "not weighed during capture, so it has no label mass or nutrition."
+        }
+      },
+      "seasonings_excluded": [
+        "seasoning_mix"
+      ]
+    },
+    "recipe_20": {
+      "targets": {
+        "pork_belly": {
+          "ingredient_id": "pork_belly",
+          "name": "豚バラ肉",
+          "food_code": "11129",
+          "cooked_food_code": "11277",
+          "food_name": "＜畜肉類＞ぶた [大型種肉] ばら 脂身つき 生",
+          "cooked_food_name": "＜畜肉類＞ぶた [大型種肉] ばら 脂身つき 焼き",
+          "raw_weight_g": 47.2
+        },
+        "carrot": {
+          "ingredient_id": "carrot",
+          "name": "にんじん",
+          "food_code": "06214",
+          "cooked_food_code": "06215",
+          "food_name": "にんじん 根 皮むき 生",
+          "cooked_food_name": "にんじん 根 皮むき ゆで",
+          "raw_weight_g": 44.0
+        },
+        "onion": {
+          "ingredient_id": "onion",
+          "name": "玉ねぎ",
+          "food_code": "06153",
+          "cooked_food_code": "06155",
+          "food_name": "たまねぎ りん茎 生",
+          "cooked_food_name": "たまねぎ りん茎 ゆで",
+          "raw_weight_g": 61.2
+        },
+        "potato": {
+          "ingredient_id": "potato",
+          "name": "じゃがいも",
+          "food_code": "02017",
+          "cooked_food_code": "02019",
+          "food_name": "じゃがいも 塊茎 生",
+          "cooked_food_name": "じゃがいも 塊茎 水煮",
+          "raw_weight_g": 81.8
+        }
+      },
+      "seasonings_excluded": [
+        "water",
+        "curry_roux",
+        "garlic_paste",
+        "ginger_paste",
+        "vegetable_oil"
+      ]
+    },
+    "recipe_21": {
+      "targets": {
+        "cucumber": {
+          "ingredient_id": "cucumber",
+          "name": "きゅうり（塩もみ後）",
+          "food_code": "06065",
+          "cooked_food_code": "06065",
+          "food_name": "きゅうり 果実 生",
+          "cooked_food_name": "きゅうり 果実 生",
+          "raw_weight_g": 51.3
+        },
+        "wakame": {
+          "ingredient_id": "wakame",
+          "name": "わかめ（戻し後）",
+          "food_code": "09044",
+          "cooked_food_code": "09041",
+          "food_name": "わかめ カットわかめ",
+          "cooked_food_name": "わかめ 乾燥わかめ 素干し 水戻し",
+          "raw_weight_g": 6.7
+        },
+        "octopus": {
+          "ingredient_id": "octopus",
+          "name": "たこ（茹で・水切り後）",
+          "food_code": "10362",
+          "cooked_food_code": "10362",
+          "food_name": "＜いか・たこ類＞（たこ類） まだこ ゆで",
+          "cooked_food_name": "＜いか・たこ類＞（たこ類） まだこ ゆで",
+          "raw_weight_g": 62.9
+        }
+      },
+      "seasonings_excluded": [
+        "sweet_vinegar",
+        "salt"
+      ]
+    },
+    "recipe_22": {
+      "targets": {
+        "spinach": {
+          "ingredient_id": "spinach",
+          "name": "ほうれん草（熱湯後）",
+          "food_code": "06267",
+          "cooked_food_code": "06268",
+          "food_name": "ほうれんそう 葉 通年平均 生",
+          "cooked_food_name": "ほうれんそう 葉 通年平均 ゆで",
+          "raw_weight_g": 49.0
+        }
+      },
+      "seasonings_excluded": [
+        "seasoning_mix",
+        "salt"
+      ]
+    },
+    "recipe_23": {
+      "targets": {
+        "mackerel_canned": {
+          "ingredient_id": "mackerel_canned",
+          "name": "サバ（固形分）",
+          "food_code": "10164",
+          "cooked_food_code": "10164",
+          "food_name": "＜魚類＞（さば類） 缶詰 水煮",
+          "cooked_food_name": "＜魚類＞（さば類） 缶詰 水煮",
+          "raw_weight_g": 67.2
+        },
+        "onion": {
+          "ingredient_id": "onion",
+          "name": "玉ねぎ",
+          "food_code": "06153",
+          "cooked_food_code": "06155",
+          "food_name": "たまねぎ りん茎 生",
+          "cooked_food_name": "たまねぎ りん茎 ゆで",
+          "raw_weight_g": 39.3
+        },
+        "zucchini": {
+          "ingredient_id": "zucchini",
+          "name": "ズッキーニ",
+          "food_code": "06116",
+          "cooked_food_code": "06116",
+          "food_name": "ズッキーニ 果実 生",
+          "cooked_food_name": "ズッキーニ 果実 生",
+          "raw_weight_g": 43.3
+        },
+        "canned_tomato": {
+          "ingredient_id": "canned_tomato",
+          "name": "ホールトマト缶",
+          "food_code": "06184",
+          "cooked_food_code": "06184",
+          "food_name": "（トマト類） 缶詰 ホール 食塩無添加",
+          "cooked_food_name": "（トマト類） 缶詰 ホール 食塩無添加",
+          "raw_weight_g": 126.5
+        }
+      },
+      "seasonings_excluded": [
+        "mackerel_juice",
+        "olive_oil",
+        "garlic_paste",
+        "consomme"
+      ]
+    },
+    "recipe_24": {
+      "targets": {
+        "beef": {
+          "ingredient_id": "beef",
+          "name": "牛もも薄切り肉",
+          "food_code": "11076",
+          "cooked_food_code": "11270",
+          "food_name": "＜畜肉類＞うし [輸入牛肉] もも 皮下脂肪なし 生",
+          "cooked_food_name": "＜畜肉類＞うし [輸入牛肉] もも 皮下脂肪なし 焼き",
+          "raw_weight_g": 51.9
+        },
+        "onion": {
+          "ingredient_id": "onion",
+          "name": "玉ねぎ",
+          "food_code": "06153",
+          "cooked_food_code": "06336",
+          "food_name": "たまねぎ りん茎 生",
+          "cooked_food_name": "たまねぎ りん茎 油いため",
+          "raw_weight_g": 59.7
+        },
+        "asparagus": {
+          "ingredient_id": "asparagus",
+          "name": "アスパラガス（ゆで後）",
+          "food_code": "06007",
+          "cooked_food_code": "06008",
+          "food_name": "アスパラガス 若茎 生",
+          "cooked_food_name": "アスパラガス 若茎 ゆで",
+          "raw_weight_g": 21.8
+        }
+      },
+      "seasonings_excluded": [
+        "seasoning_mix_a",
+        "seasoning_mix_b",
+        "seasoning_mix_c",
+        "vegetable_oil"
+      ]
+    },
+    "recipe_01": {
+      "targets": {
+        "pork": {
+          "ingredient_id": "pork",
+          "name": "豚もも薄切り肉",
+          "food_code": "11130",
+          "cooked_food_code": "11133",
+          "food_name": "ぶた [大型種肉] もも 脂身つき 生",
+          "cooked_food_name": "ぶた [大型種肉] もも 皮下脂肪なし ゆで",
+          "raw_weight_g": 98.8
+        },
+        "potato": {
+          "ingredient_id": "potato",
+          "name": "じゃがいも",
+          "food_code": "02017",
+          "cooked_food_code": "02019",
+          "food_name": "じゃがいも 塊茎 生",
+          "cooked_food_name": "じゃがいも 塊茎 水煮",
+          "raw_weight_g": 134.0
+        },
+        "carrot": {
+          "ingredient_id": "carrot",
+          "name": "にんじん",
+          "food_code": "06214",
+          "cooked_food_code": "06215",
+          "food_name": "にんじん 根 皮むき 生",
+          "cooked_food_name": "にんじん 根 皮むき ゆで",
+          "raw_weight_g": 70.3
+        },
+        "onion": {
+          "ingredient_id": "onion",
+          "name": "玉ねぎ",
+          "food_code": "06153",
+          "cooked_food_code": "06155",
+          "food_name": "たまねぎ りん茎 生",
+          "cooked_food_name": "たまねぎ りん茎 ゆで",
+          "raw_weight_g": 85.2
+        }
+      },
+      "seasonings_excluded": [
+        "soy_sauce",
+        "cooking_sake",
+        "mirin",
+        "granulated_dashi",
+        "sugar",
+        "vegetable_oil",
+        "water"
+      ]
+    },
+    "recipe_25": {
+      "targets": {
+        "komatsuna": {
+          "ingredient_id": "komatsuna",
+          "name": "小松菜",
+          "food_code": "06086",
+          "cooked_food_code": "06087",
+          "food_name": "こまつな 葉 生",
+          "cooked_food_name": "こまつな 葉 ゆで",
+          "raw_weight_g": 49.4
+        },
+        "carrot": {
+          "ingredient_id": "carrot",
+          "name": "にんじん",
+          "food_code": "06214",
+          "cooked_food_code": "06215",
+          "food_name": "にんじん 根 皮むき 生",
+          "cooked_food_name": "にんじん 根 皮むき ゆで",
+          "raw_weight_g": 23.9
+        },
+        "bean_sprouts": {
+          "ingredient_id": "bean_sprouts",
+          "name": "もやし",
+          "food_code": "06291",
+          "cooked_food_code": "06292",
+          "food_name": "もやし 緑豆 生",
+          "cooked_food_name": "もやし 緑豆 ゆで",
+          "raw_weight_g": 50.9
+        }
+      },
+      "seasonings_excluded": [
+        "sesame_oil",
+        "chicken_stock_powder"
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "script": "benchmarks/nutrition_estimation/scripts/plot_quantity_response_supervised.py",
+  "python": "3.10.12",
+  "numpy": "1.26.4",
+  "matplotlib": "3.5.1",
+  "condition": "fixed",
+  "panel_a_model": "RGB",
+  "panel_b_model": "RGB+V",
+  "bootstrap": 5000,
+  "seed": 0,
+  "models": [
+    {
+      "label": "RGB",
+      "path": "outputs/resnet50_rgb/eval/predictions.csv",
+      "sha256": "ca1c464d785eb25133697c40754d506dd57856f35d254aea0e3b3219ab92e7b5",
+      "n_uniform_fixed": 600
+    },
+    {
+      "label": "RGB+V",
+      "path": "outputs/resnet50_mv_fusion/eval/predictions.csv",
+      "sha256": "06108621bea1bc4a1986fd83320ad8aad05034e63eb812e2ef590ad3835c7c09",
+      "n_uniform_fixed": 600
+    }
+  ],
+  "outputs": [
+    "results/quantity_response/supervised/points_mass.csv",
+    "results/quantity_response/supervised/points_kcal.csv"
+  ],
+  "skipped_nonpositive_denominator": {
+    "mass": 0,
+    "kcal": 0,
+    "fat": 0,
+    "carb": 0,
+    "protein": 0
+  }
+}

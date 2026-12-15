@@ -1,0 +1,1102 @@
+{
+  "recipe_01": {
+    "main_ingredients": [
+      "豚もも薄切り肉",
+      "じゃがいも",
+      "にんじん",
+      "玉ねぎ"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "soy_sauce",
+        "name_ja": "しょうゆ",
+        "food_code": "17007",
+        "source_components": [
+          "soy_sauce"
+        ]
+      },
+      {
+        "component": "cooking_sake",
+        "name_ja": "料理酒",
+        "food_code": "16001",
+        "source_components": [
+          "cooking_sake"
+        ]
+      },
+      {
+        "component": "mirin",
+        "name_ja": "みりん",
+        "food_code": "16025",
+        "source_components": [
+          "mirin"
+        ]
+      },
+      {
+        "component": "granulated_dashi",
+        "name_ja": "顆粒和風だし",
+        "food_code": "17028",
+        "source_components": [
+          "granulated_dashi"
+        ]
+      },
+      {
+        "component": "sugar",
+        "name_ja": "砂糖",
+        "food_code": "03003",
+        "source_components": [
+          "sugar"
+        ]
+      },
+      {
+        "component": "vegetable_oil",
+        "name_ja": "植物油",
+        "food_code": "14006",
+        "source_components": [
+          "vegetable_oil"
+        ]
+      }
+    ]
+  },
+  "recipe_02": {
+    "main_ingredients": [
+      "鶏もも肉",
+      "大根",
+      "にんじん"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "cooking_sake",
+        "name_ja": "料理酒",
+        "food_code": "16001",
+        "source_components": [
+          "cooking_sake"
+        ]
+      },
+      {
+        "component": "sugar",
+        "name_ja": "砂糖",
+        "food_code": "03003",
+        "source_components": [
+          "sugar"
+        ]
+      },
+      {
+        "component": "vinegar",
+        "name_ja": "酢",
+        "food_code": "17016",
+        "source_components": [
+          "vinegar"
+        ]
+      },
+      {
+        "component": "mirin",
+        "name_ja": "みりん",
+        "food_code": "16025",
+        "source_components": [
+          "mirin"
+        ]
+      },
+      {
+        "component": "soy_sauce",
+        "name_ja": "しょうゆ",
+        "food_code": "17007",
+        "source_components": [
+          "soy_sauce"
+        ]
+      },
+      {
+        "component": "vegetable_oil",
+        "name_ja": "植物油",
+        "food_code": "14006",
+        "source_components": [
+          "vegetable_oil"
+        ]
+      }
+    ]
+  },
+  "recipe_03": {
+    "main_ingredients": [
+      "豚もも薄切り肉",
+      "キャベツ",
+      "にんじん",
+      "もやし",
+      "ピーマン"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "cake_flour",
+        "name_ja": "薄力粉",
+        "food_code": "01015",
+        "source_components": [
+          "cake_flour"
+        ]
+      },
+      {
+        "component": "cooking_sake",
+        "name_ja": "料理酒",
+        "food_code": "16001",
+        "source_components": [
+          "cooking_sake"
+        ]
+      },
+      {
+        "component": "soy_sauce",
+        "name_ja": "しょうゆ",
+        "food_code": "17007",
+        "source_components": [
+          "soy_sauce"
+        ]
+      },
+      {
+        "component": "oyster_sauce",
+        "name_ja": "オイスターソース",
+        "food_code": "17031",
+        "source_components": [
+          "oyster_sauce"
+        ]
+      },
+      {
+        "component": "chicken_stock_powder",
+        "name_ja": "鶏がらスープの素",
+        "food_code": "17093",
+        "source_components": [
+          "chicken_stock_powder"
+        ]
+      },
+      {
+        "component": "vegetable_oil",
+        "name_ja": "植物油",
+        "food_code": "14006",
+        "source_components": [
+          "vegetable_oil"
+        ]
+      }
+    ]
+  },
+  "recipe_04": {
+    "main_ingredients": [
+      "豚もも薄切り肉",
+      "玉ねぎ"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "mixed_miso",
+        "name_ja": "合わせみそ",
+        "food_code": "17045",
+        "source_components": [
+          "mixed_miso"
+        ]
+      },
+      {
+        "component": "cooking_sake",
+        "name_ja": "料理酒",
+        "food_code": "16001",
+        "source_components": [
+          "cooking_sake"
+        ]
+      },
+      {
+        "component": "soy_sauce",
+        "name_ja": "しょうゆ",
+        "food_code": "17007",
+        "source_components": [
+          "soy_sauce"
+        ]
+      },
+      {
+        "component": "sugar",
+        "name_ja": "砂糖",
+        "food_code": "03003",
+        "source_components": [
+          "sugar"
+        ]
+      },
+      {
+        "component": "vegetable_oil",
+        "name_ja": "植物油",
+        "food_code": "14006",
+        "source_components": [
+          "vegetable_oil"
+        ]
+      }
+    ]
+  },
+  "recipe_05": {
+    "main_ingredients": [
+      "キャベツ",
+      "にんじん",
+      "ハム",
+      "コーン"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "salt",
+        "name_ja": "食塩",
+        "food_code": "17012",
+        "source_components": [
+          "salt"
+        ]
+      },
+      {
+        "component": "mayonnaise",
+        "name_ja": "マヨネーズ",
+        "food_code": "17042",
+        "source_components": [
+          "mayonnaise"
+        ]
+      },
+      {
+        "component": "sugar",
+        "name_ja": "砂糖",
+        "food_code": "03003",
+        "source_components": [
+          "sugar"
+        ]
+      },
+      {
+        "component": "vinegar",
+        "name_ja": "酢",
+        "food_code": "17016",
+        "source_components": [
+          "vinegar"
+        ]
+      }
+    ]
+  },
+  "recipe_06": {
+    "main_ingredients": [
+      "米・ご飯",
+      "鶏もも肉",
+      "にんじん",
+      "しめじ",
+      "こんにゃく",
+      "油揚げ"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "cooking_sake",
+        "name_ja": "料理酒",
+        "food_code": "16001",
+        "source_components": [
+          "cooking_sake"
+        ]
+      },
+      {
+        "component": "soy_sauce",
+        "name_ja": "しょうゆ",
+        "food_code": "17007",
+        "source_components": [
+          "soy_sauce_chicken"
+        ]
+      },
+      {
+        "component": "mirin",
+        "name_ja": "みりん",
+        "food_code": "16025",
+        "source_components": [
+          "mirin"
+        ]
+      },
+      {
+        "component": "salt",
+        "name_ja": "食塩",
+        "food_code": "17012",
+        "source_components": [
+          "salt"
+        ]
+      },
+      {
+        "component": "granulated_dashi",
+        "name_ja": "顆粒和風だし",
+        "food_code": "17028",
+        "source_components": [
+          "granulated_dashi"
+        ]
+      }
+    ]
+  },
+  "recipe_07": {
+    "main_ingredients": [
+      "まいたけ",
+      "チンゲン菜",
+      "卵"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "mayonnaise",
+        "name_ja": "マヨネーズ",
+        "food_code": "17042",
+        "source_components": [
+          "mayonnaise"
+        ]
+      },
+      {
+        "component": "sesame_oil",
+        "name_ja": "ごま油",
+        "food_code": "14002",
+        "source_components": [
+          "sesame_oil"
+        ]
+      },
+      {
+        "component": "chicken_stock_powder",
+        "name_ja": "鶏がらスープの素",
+        "food_code": "17093",
+        "source_components": [
+          "chicken_stock_powder"
+        ]
+      }
+    ]
+  },
+  "recipe_08": {
+    "main_ingredients": [
+      "鶏もも肉",
+      "にんじん",
+      "こんにゃく",
+      "れんこん",
+      "ごぼう",
+      "たけのこ",
+      "里芋",
+      "絹さや",
+      "しいたけ"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "vegetable_oil",
+        "name_ja": "植物油",
+        "food_code": "14006",
+        "source_components": [
+          "vegetable_oil"
+        ]
+      },
+      {
+        "component": "soy_sauce",
+        "name_ja": "しょうゆ",
+        "food_code": "17007",
+        "source_components": [
+          "soy_sauce"
+        ]
+      },
+      {
+        "component": "mirin",
+        "name_ja": "みりん",
+        "food_code": "16025",
+        "source_components": [
+          "mirin_simmer"
+        ]
+      }
+    ]
+  },
+  "recipe_09": {
+    "main_ingredients": [
+      "豚ひき肉",
+      "春雨",
+      "にら",
+      "長ねぎ"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "garlic_paste",
+        "name_ja": "チューブにんにく",
+        "food_code": "17076",
+        "source_components": [
+          "garlic_paste"
+        ]
+      },
+      {
+        "component": "ginger_paste",
+        "name_ja": "チューブしょうが",
+        "food_code": "17069",
+        "source_components": [
+          "ginger_paste"
+        ]
+      },
+      {
+        "component": "vegetable_oil",
+        "name_ja": "植物油",
+        "food_code": "14006",
+        "source_components": [
+          "vegetable_oil"
+        ]
+      },
+      {
+        "component": "doubanjiang",
+        "name_ja": "豆板醤",
+        "food_code": "17004",
+        "source_components": [
+          "doubanjiang"
+        ]
+      },
+      {
+        "component": "cooking_sake",
+        "name_ja": "料理酒",
+        "food_code": "16001",
+        "source_components": [
+          "cooking_sake"
+        ]
+      },
+      {
+        "component": "soy_sauce",
+        "name_ja": "しょうゆ",
+        "food_code": "17007",
+        "source_components": [
+          "soy_sauce"
+        ]
+      },
+      {
+        "component": "sugar",
+        "name_ja": "砂糖",
+        "food_code": "03003",
+        "source_components": [
+          "sugar"
+        ]
+      },
+      {
+        "component": "salt",
+        "name_ja": "食塩",
+        "food_code": "17012",
+        "source_components": [
+          "salt"
+        ]
+      },
+      {
+        "component": "sesame_oil",
+        "name_ja": "ごま油",
+        "food_code": "14002",
+        "source_components": [
+          "sesame_oil"
+        ]
+      },
+      {
+        "component": "potato_starch",
+        "name_ja": "片栗粉",
+        "food_code": "02034",
+        "source_components": [
+          "potato_starch"
+        ]
+      }
+    ]
+  },
+  "recipe_10": {
+    "main_ingredients": [
+      "白米・ご飯"
+    ],
+    "seasonings_and_cooking_ingredients": []
+  },
+  "recipe_11": {
+    "main_ingredients": [
+      "鮭の身",
+      "鮭の皮"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "vegetable_oil",
+        "name_ja": "植物油",
+        "food_code": "14006",
+        "source_components": [
+          "vegetable_oil"
+        ]
+      }
+    ]
+  },
+  "recipe_12": {
+    "main_ingredients": [
+      "ささみ",
+      "かぼちゃ",
+      "しめじ"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "potato_starch",
+        "name_ja": "片栗粉",
+        "food_code": "02034",
+        "source_components": [
+          "potato_starch"
+        ]
+      },
+      {
+        "component": "vegetable_oil",
+        "name_ja": "植物油",
+        "food_code": "14006",
+        "source_components": [
+          "vegetable_oil"
+        ]
+      },
+      {
+        "component": "cooking_sake",
+        "name_ja": "料理酒",
+        "food_code": "16001",
+        "source_components": [
+          "cooking_sake"
+        ]
+      },
+      {
+        "component": "sugar",
+        "name_ja": "砂糖",
+        "food_code": "03003",
+        "source_components": [
+          "sugar"
+        ]
+      },
+      {
+        "component": "vinegar",
+        "name_ja": "酢",
+        "food_code": "17016",
+        "source_components": [
+          "vinegar"
+        ]
+      },
+      {
+        "component": "soy_sauce",
+        "name_ja": "しょうゆ",
+        "food_code": "17007",
+        "source_components": [
+          "soy_sauce"
+        ]
+      },
+      {
+        "component": "ketchup",
+        "name_ja": "ケチャップ",
+        "food_code": "17036",
+        "source_components": [
+          "ketchup"
+        ]
+      }
+    ]
+  },
+  "recipe_13": {
+    "main_ingredients": [
+      "なす",
+      "ツナ油漬け・油切り後"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "sesame_oil",
+        "name_ja": "ごま油",
+        "food_code": "14002",
+        "source_components": [
+          "sesame_oil"
+        ]
+      },
+      {
+        "component": "chicken_stock_powder",
+        "name_ja": "鶏がらスープの素",
+        "food_code": "17093",
+        "source_components": [
+          "chicken_stock_powder"
+        ]
+      },
+      {
+        "component": "ponzu_soy",
+        "name_ja": "ポン酢しょうゆ",
+        "food_code": "17110",
+        "source_components": [
+          "ponzu_soy"
+        ]
+      }
+    ]
+  },
+  "recipe_14": {
+    "main_ingredients": [
+      "牛肉",
+      "木綿豆腐",
+      "玉ねぎ",
+      "しらたき"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "sugar",
+        "name_ja": "砂糖",
+        "food_code": "03003",
+        "source_components": [
+          "sugar"
+        ]
+      },
+      {
+        "component": "cooking_sake",
+        "name_ja": "料理酒",
+        "food_code": "16001",
+        "source_components": [
+          "cooking_sake"
+        ]
+      },
+      {
+        "component": "soy_sauce",
+        "name_ja": "しょうゆ",
+        "food_code": "17007",
+        "source_components": [
+          "soy_sauce"
+        ]
+      },
+      {
+        "component": "mirin",
+        "name_ja": "みりん",
+        "food_code": "16025",
+        "source_components": [
+          "mirin"
+        ]
+      },
+      {
+        "component": "granulated_dashi",
+        "name_ja": "顆粒和風だし",
+        "food_code": "17028",
+        "source_components": [
+          "granulated_dashi"
+        ]
+      },
+      {
+        "component": "vegetable_oil",
+        "name_ja": "植物油",
+        "food_code": "14006",
+        "source_components": [
+          "vegetable_oil"
+        ]
+      }
+    ]
+  },
+  "recipe_15": {
+    "main_ingredients": [
+      "ミニトマト",
+      "レタス"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "consomme",
+        "name_ja": "顆粒コンソメ",
+        "food_code": "17093",
+        "source_components": [
+          "consomme"
+        ]
+      },
+      {
+        "component": "vinegar",
+        "name_ja": "酢",
+        "food_code": "17016",
+        "source_components": [
+          "vinegar"
+        ]
+      },
+      {
+        "component": "olive_oil",
+        "name_ja": "オリーブ油",
+        "food_code": "14001",
+        "source_components": [
+          "olive_oil"
+        ]
+      }
+    ]
+  },
+  "recipe_16": {
+    "main_ingredients": [
+      "大根・皮むき",
+      "ぶり・熱湯処理後"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "soy_sauce",
+        "name_ja": "しょうゆ",
+        "food_code": "17007",
+        "source_components": [
+          "soy_sauce"
+        ]
+      },
+      {
+        "component": "mirin",
+        "name_ja": "みりん",
+        "food_code": "16025",
+        "source_components": [
+          "mirin"
+        ]
+      },
+      {
+        "component": "sugar",
+        "name_ja": "砂糖",
+        "food_code": "03003",
+        "source_components": [
+          "sugar"
+        ]
+      },
+      {
+        "component": "cooking_sake",
+        "name_ja": "料理酒",
+        "food_code": "16001",
+        "source_components": [
+          "cooking_sake"
+        ]
+      },
+      {
+        "component": "ginger_paste",
+        "name_ja": "チューブしょうが",
+        "food_code": "17069",
+        "source_components": [
+          "ginger_paste"
+        ]
+      }
+    ]
+  },
+  "recipe_17": {
+    "main_ingredients": [
+      "エビ（解凍後）",
+      "貝・ホタテ（解凍後）",
+      "イカ（解凍後）",
+      "キャベツ（ざく切り）"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "olive_oil",
+        "name_ja": "オリーブ油",
+        "food_code": "14001",
+        "source_components": [
+          "olive_oil"
+        ]
+      },
+      {
+        "component": "garlic_paste",
+        "name_ja": "チューブにんにく",
+        "food_code": "17076",
+        "source_components": [
+          "garlic_paste"
+        ]
+      },
+      {
+        "component": "consomme",
+        "name_ja": "顆粒コンソメ",
+        "food_code": "17093",
+        "source_components": [
+          "consomme"
+        ]
+      }
+    ]
+  },
+  "recipe_18": {
+    "main_ingredients": [
+      "鶏むね肉",
+      "玉ねぎ",
+      "にんじん",
+      "ブロッコリー"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "cooking_sake",
+        "name_ja": "料理酒",
+        "food_code": "16001",
+        "source_components": [
+          "cooking_sake"
+        ]
+      },
+      {
+        "component": "sesame_oil",
+        "name_ja": "ごま油",
+        "food_code": "14002",
+        "source_components": [
+          "sesame_oil"
+        ]
+      },
+      {
+        "component": "mayonnaise",
+        "name_ja": "マヨネーズ",
+        "food_code": "17042",
+        "source_components": [
+          "mayonnaise"
+        ]
+      },
+      {
+        "component": "sugar",
+        "name_ja": "砂糖",
+        "food_code": "03003",
+        "source_components": [
+          "sugar"
+        ]
+      },
+      {
+        "component": "soy_sauce",
+        "name_ja": "しょうゆ",
+        "food_code": "17007",
+        "source_components": [
+          "soy_sauce"
+        ]
+      },
+      {
+        "component": "vinegar",
+        "name_ja": "酢",
+        "food_code": "17016",
+        "source_components": [
+          "vinegar"
+        ]
+      }
+    ]
+  },
+  "recipe_19": {
+    "main_ingredients": [
+      "さつまいも",
+      "かぼちゃ（解凍後）",
+      "ブロッコリー（解凍後）",
+      "ベーコン",
+      "白いりごま"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "cooking_sake",
+        "name_ja": "料理酒",
+        "food_code": "16001",
+        "source_components": [
+          "cooking_sake"
+        ]
+      },
+      {
+        "component": "soy_sauce",
+        "name_ja": "しょうゆ",
+        "food_code": "17007",
+        "source_components": [
+          "soy_sauce"
+        ]
+      },
+      {
+        "component": "oyster_sauce",
+        "name_ja": "オイスターソース",
+        "food_code": "17031",
+        "source_components": [
+          "oyster_sauce"
+        ]
+      },
+      {
+        "component": "mirin",
+        "name_ja": "みりん",
+        "food_code": "16025",
+        "source_components": [
+          "mirin"
+        ]
+      },
+      {
+        "component": "sugar",
+        "name_ja": "砂糖",
+        "food_code": "03003",
+        "source_components": [
+          "sugar"
+        ]
+      },
+      {
+        "component": "sesame_oil",
+        "name_ja": "ごま油",
+        "food_code": "14002",
+        "source_components": [
+          "sesame_oil"
+        ]
+      }
+    ]
+  },
+  "recipe_20": {
+    "main_ingredients": [
+      "豚バラ肉",
+      "にんじん",
+      "玉ねぎ",
+      "じゃがいも"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "curry_roux",
+        "name_ja": "カレールウ",
+        "food_code": "17051",
+        "source_components": [
+          "curry_roux"
+        ]
+      },
+      {
+        "component": "ginger_paste",
+        "name_ja": "チューブしょうが",
+        "food_code": "17069",
+        "source_components": [
+          "ginger_paste"
+        ]
+      },
+      {
+        "component": "garlic_paste",
+        "name_ja": "チューブにんにく",
+        "food_code": "17076",
+        "source_components": [
+          "garlic_paste"
+        ]
+      },
+      {
+        "component": "vegetable_oil",
+        "name_ja": "植物油",
+        "food_code": "14006",
+        "source_components": [
+          "vegetable_oil"
+        ]
+      }
+    ]
+  },
+  "recipe_21": {
+    "main_ingredients": [
+      "きゅうり（塩もみ後）",
+      "わかめ（戻し後）",
+      "たこ（茹で・水切り後）"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "vinegar",
+        "name_ja": "酢",
+        "food_code": "17016",
+        "source_components": [
+          "vinegar"
+        ]
+      },
+      {
+        "component": "sugar",
+        "name_ja": "砂糖",
+        "food_code": "03003",
+        "source_components": [
+          "sugar"
+        ]
+      }
+    ]
+  },
+  "recipe_22": {
+    "main_ingredients": [
+      "ほうれん草（熱湯後）"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "soy_sauce",
+        "name_ja": "しょうゆ",
+        "food_code": "17007",
+        "source_components": [
+          "soy_sauce"
+        ]
+      },
+      {
+        "component": "mirin",
+        "name_ja": "みりん",
+        "food_code": "16025",
+        "source_components": [
+          "mirin"
+        ]
+      },
+      {
+        "component": "granulated_dashi",
+        "name_ja": "顆粒和風だし",
+        "food_code": "17028",
+        "source_components": [
+          "granulated_dashi"
+        ]
+      }
+    ]
+  },
+  "recipe_23": {
+    "main_ingredients": [
+      "サバ（固形分）",
+      "玉ねぎ",
+      "ズッキーニ",
+      "ホールトマト缶"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "mackerel_juice_proxy",
+        "name_ja": "さば缶の汁",
+        "food_code": "10164",
+        "source_components": [
+          "mackerel_juice_proxy"
+        ]
+      },
+      {
+        "component": "garlic_paste",
+        "name_ja": "チューブにんにく",
+        "food_code": "17076",
+        "source_components": [
+          "garlic_paste"
+        ]
+      },
+      {
+        "component": "solid_bouillon",
+        "name_ja": "固形ブイヨン",
+        "food_code": "17093",
+        "source_components": [
+          "solid_bouillon"
+        ]
+      },
+      {
+        "component": "olive_oil",
+        "name_ja": "オリーブ油",
+        "food_code": "14001",
+        "source_components": [
+          "olive_oil"
+        ]
+      }
+    ]
+  },
+  "recipe_24": {
+    "main_ingredients": [
+      "牛もも薄切り肉",
+      "玉ねぎ",
+      "アスパラガス（ゆで後）"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "cooking_sake",
+        "name_ja": "料理酒",
+        "food_code": "16001",
+        "source_components": [
+          "cooking_sake_A"
+        ]
+      },
+      {
+        "component": "soy_sauce",
+        "name_ja": "しょうゆ",
+        "food_code": "17007",
+        "source_components": [
+          "soy_sauce_A"
+        ]
+      },
+      {
+        "component": "potato_starch",
+        "name_ja": "片栗粉",
+        "food_code": "02034",
+        "source_components": [
+          "potato_starch_A"
+        ]
+      },
+      {
+        "component": "oyster_sauce",
+        "name_ja": "オイスターソース",
+        "food_code": "17031",
+        "source_components": [
+          "oyster_sauce_B"
+        ]
+      },
+      {
+        "component": "chicken_stock_powder",
+        "name_ja": "鶏がらスープの素",
+        "food_code": "17093",
+        "source_components": [
+          "chicken_stock_B"
+        ]
+      }
+    ]
+  },
+  "recipe_25": {
+    "main_ingredients": [
+      "小松菜",
+      "にんじん",
+      "もやし"
+    ],
+    "seasonings_and_cooking_ingredients": [
+      {
+        "component": "sesame_oil",
+        "name_ja": "ごま油",
+        "food_code": "14002",
+        "source_components": [
+          "sesame_oil"
+        ]
+      },
+      {
+        "component": "chicken_stock_powder",
+        "name_ja": "鶏がらスープの素",
+        "food_code": "17093",
+        "source_components": [
+          "chicken_stock_powder"
+        ]
+      }
+    ]
+  }
+}

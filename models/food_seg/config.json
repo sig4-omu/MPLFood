@@ -1,0 +1,21 @@
+{
+  "input_size": [
+    448,
+    448
+  ],
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "output": "logits",
+  "postprocess": {
+    "type": "binary_sigmoid_mask",
+    "threshold": 0.5
+  }
+}

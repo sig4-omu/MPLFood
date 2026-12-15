@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use MPLFood, please cite the paper below."
+title: "MPLFood"
+license: CC-BY-4.0
+authors:
+  - family-names: Urushihara
+    given-names: Naoki
+  - family-names: Takao
+    given-names: Rikio
+  - family-names: Okabe
+    given-names: Noriko
+  - family-names: Tanaka
+    given-names: Yoshinari
+  - family-names: Inoue
+    given-names: Katsufumi
+preferred-citation:
+  type: conference-paper
+  doi: "10.1145/3862739.3863310"
+  title: "MPLFood: A Benchmark for Cross-Plate Consistency in Japanese Food-Mass and Nutrition Estimation"
+  authors:
+    - family-names: Urushihara
+      given-names: Naoki
+      affiliation: Osaka Metropolitan University
+    - family-names: Takao
+      given-names: Rikio
+      affiliation: Osaka Metropolitan University
+    - family-names: Okabe
+      given-names: Noriko
+      affiliation: Osaka Metropolitan University
+    - family-names: Tanaka
+      given-names: Yoshinari
+      affiliation: Osaka Metropolitan University
+    - family-names: Inoue
+      given-names: Katsufumi
+      affiliation: Osaka Metropolitan University
+  collection-title: "Proceedings of the ACM Multimedia Asia Conference (MMAsia '26)"
+  publisher:
+    name: ACM
+  conference:
+    name: "ACM Multimedia Asia 2026"
+    city: Hanoi
+    country: VN
+  year: 2026

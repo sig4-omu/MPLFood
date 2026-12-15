@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.cache/
+.env
+
+# Dataset and run outputs
+/data/
+/outputs/
+*.log
+
+# Upstream code and weights fetched by scripts/fetch_literature_methods.sh
+/third_party/*
+!/third_party/README.md
+
+# Model weights
+models/**/*.pt
+models/**/*.pth
+models/**/*.onnx
+models/**/*.engine
+
+# Preprocessing scratch
+**/_work/
+**/_out/

@@ -1,0 +1,113 @@
+# Table 4: OmniFood8K adaptation (RGB + predicted depth) and supplementary Table 5.
+# Run with: python scripts/run_experiment.py configs/experiments/omnifood8k_pseudo_depth.yaml
+# Conditions: docs/EXPERIMENT_CONDITIONS.md. Recorded run: results/nutrition_estimation/omnifood8k_pseudo_depth/
+experiment_id: omnifood8k_pseudo_depth
+paper: Table 4, row "OmniFood8K adaptation (RGB + predicted depth)" and supplementary Table 5
+benchmark: nutrition_estimation
+train:
+  entrypoint: benchmarks/nutrition_estimation/scripts/train_literature.py
+  args:
+  - --method
+  - omnifood8k_official
+  - --seed
+  - '0'
+  - --out-dir
+  - outputs/omnifood8k_pseudo_depth
+  - --crops-root
+  - /data/crops
+  - --gt
+  - configs/nutrition/camera_ready/gt_by_sample.jsonl
+  - --folds-file
+  - configs/folds_5fold.json
+  - --recipe-map
+  - configs/nutrition/camera_ready/recipe_foodcode_map.json
+  - --folds
+  - '0'
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - --img-size
+  - '384'
+  - --depth-dir
+  - /data/crops/_pseudo_depth
+  - --depth-normalization
+  - imagenet_minmax
+  - --augmentation
+  - none
+  - --upstream-dir
+  - third_party/OmniFood8K-food
+  - --swin-weights
+  - third_party/OmniFood8K-food/pth/swin_base_patch4_window12_384_22k.pth
+  - --convnext-weights
+  - third_party/OmniFood8K-food/pth/convnext_small_22k_1k_384.pth
+  - --alignment-weight
+  - '0.1'
+  - --task-priority-alpha
+  - '0.3'
+  - --epochs
+  - '150'
+  - --batch-size
+  - '8'
+  - --lr
+  - '0.0001'
+  - --backbone-lr
+  - '0.00001'
+  - --weight-decay
+  - '0.0001'
+  - --eta-min
+  - '0.000002'
+  - --scheduler-t-max
+  - '100'
+  - --n-val-recipes
+  - '4'
+  - --num-workers
+  - '8'
+  - --spec
+  - configs/experiments/omnifood8k_pseudo_depth.yaml
+eval:
+  entrypoint: benchmarks/nutrition_estimation/scripts/eval_literature.py
+  args:
+  - --seed
+  - '0'
+  - --ckpt-dir
+  - outputs/omnifood8k_pseudo_depth
+  - --out-dir
+  - outputs/omnifood8k_pseudo_depth/eval
+  - --crops-root
+  - /data/crops
+  - --gt
+  - configs/nutrition/camera_ready/gt_by_sample.jsonl
+  - --folds-file
+  - configs/folds_5fold.json
+  - --recipe-map
+  - configs/nutrition/camera_ready/recipe_foodcode_map.json
+  - --folds
+  - '0'
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - --n-val-recipes
+  - '4'
+  - --depth-dir
+  - /data/crops/_pseudo_depth
+  - --batch-size
+  - '8'
+  - --num-workers
+  - '8'
+notes:
+- Upstream source is pinned to commit a12dcc26d45a2a548f3a79ecde8f1e49c83470a3 and imported from third_party
+  at runtime.
+- The upstream repository has no license file, so its source is not copied into MPLFood.
+- Published ImageNet-22K backbone files are required; the trained Nutrition5k checkpoint is intentionally
+  not used.
+- The released modules and optimizer schedule are retained, while MPLFood folds, targets, continuous one-channel
+  pseudo-depth, and fold-mean loss normalization replace the upstream dataset-specific parts.
+- 'Backbone SHA256: ConvNeXt e891e213cef59c33c099b502ec2adbad7e0d02b6c1ea2847127a3d0f00a88395; Swin 70812ab6b0a7a38712409d13976df9431632466eaacf991d5e90d9a1e91f3ab1.'
+- 'Paper aggregation (scripts/verify_paper_tables.py): fixed-camera PMAE = per-fold PMAE, fold mean +/-
+  population std, read from eval/metrics.json; broad-set PMAE (per fold over the 1,259 broad captures)
+  and cross-plate CV (fixed-camera image sets) are computed from eval/predictions.csv.'
+- 'Augmentation is not passed on the command line and uses the code default, as in the paper run (train.py:
+  make_dataset augmentation=''standard'', i.e. random horizontal flip + RGB ColorJitter; literature methods:
+  --augmentation as declared in train_args).'

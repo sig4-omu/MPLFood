@@ -1,0 +1,95 @@
+# Table 4: Nutrition5k early fusion (RGB-D) and supplementary Table 5.
+# Run with: python scripts/run_experiment.py configs/experiments/nutrition5k_rgbd.yaml
+# Conditions: docs/EXPERIMENT_CONDITIONS.md. Recorded run: results/nutrition_estimation/nutrition5k_rgbd/
+experiment_id: nutrition5k_rgbd
+paper: Table 4, row "Nutrition5k early fusion (RGB-D)" and supplementary Table 5
+benchmark: nutrition_estimation
+train:
+  entrypoint: benchmarks/nutrition_estimation/scripts/train_literature.py
+  args:
+  - --method
+  - nutrition5k_early_fusion
+  - --seed
+  - '0'
+  - --out-dir
+  - outputs/nutrition5k_rgbd
+  - --crops-root
+  - /data/crops
+  - --gt
+  - configs/nutrition/camera_ready/gt_by_sample.jsonl
+  - --folds-file
+  - configs/folds_5fold.json
+  - --recipe-map
+  - configs/nutrition/camera_ready/recipe_foodcode_map.json
+  - --folds
+  - '0'
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - --img-size
+  - '299'
+  - --pretrained
+  - '1'
+  - --dropout
+  - '0.3'
+  - --epochs
+  - '50'
+  - --batch-size
+  - '32'
+  - --lr
+  - '0.0001'
+  - --weight-decay
+  - '0.0001'
+  - --eta-min
+  - '0'
+  - --n-val-recipes
+  - '4'
+  - --num-workers
+  - '8'
+  - --depth-normalization
+  - zscore
+  - --augmentation
+  - standard
+  - --spec
+  - configs/experiments/nutrition5k_rgbd.yaml
+eval:
+  entrypoint: benchmarks/nutrition_estimation/scripts/eval_literature.py
+  args:
+  - --seed
+  - '0'
+  - --ckpt-dir
+  - outputs/nutrition5k_rgbd
+  - --out-dir
+  - outputs/nutrition5k_rgbd/eval
+  - --crops-root
+  - /data/crops
+  - --gt
+  - configs/nutrition/camera_ready/gt_by_sample.jsonl
+  - --folds-file
+  - configs/folds_5fold.json
+  - --recipe-map
+  - configs/nutrition/camera_ready/recipe_foodcode_map.json
+  - --folds
+  - '0'
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - --n-val-recipes
+  - '4'
+  - --batch-size
+  - '32'
+  - --num-workers
+  - '8'
+notes:
+- Nutrition5k publishes data and evaluation code but not the original training implementation; this condition
+  is explicitly paper-based.
+- The scheduler, optimizer, head, folds, and augmentation match inceptionv3_rgb; the input depth channel is the
+  intended ablation.
+- 'Paper aggregation (scripts/verify_paper_tables.py): fixed-camera PMAE = per-fold PMAE, fold mean +/-
+  population std, read from eval/metrics.json; broad-set PMAE (per fold over the 1,259 broad captures)
+  and cross-plate CV (fixed-camera image sets) are computed from eval/predictions.csv.'
+- 'Augmentation is not passed on the command line and uses the code default, as in the paper run (train.py:
+  make_dataset augmentation=''standard'', i.e. random horizontal flip + RGB ColorJitter; literature methods:
+  --augmentation as declared in train_args).'

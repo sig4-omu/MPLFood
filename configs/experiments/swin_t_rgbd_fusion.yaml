@@ -1,0 +1,87 @@
+# Table 4: Swin-T fusion (RGB-D) and supplementary Table 5.
+# Run with: python scripts/run_experiment.py configs/experiments/swin_t_rgbd_fusion.yaml
+# Conditions: docs/EXPERIMENT_CONDITIONS.md. Recorded run: results/nutrition_estimation/swin_t_rgbd_fusion/
+experiment_id: swin_t_rgbd_fusion
+paper: Table 4, row "Swin-T fusion (RGB-D)" and supplementary Table 5
+benchmark: nutrition_estimation
+train:
+  entrypoint: benchmarks/nutrition_estimation/scripts/train.py
+  args:
+  - --seed
+  - '0'
+  - --out-dir
+  - outputs/swin_t_rgbd_fusion
+  - --crops-root
+  - /data/crops
+  - --gt
+  - configs/nutrition/camera_ready/gt_by_sample.jsonl
+  - --folds-file
+  - configs/folds_5fold.json
+  - --recipe-map
+  - configs/nutrition/camera_ready/recipe_foodcode_map.json
+  - --folds
+  - '0'
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - --model
+  - rgbd
+  - --backbone
+  - swin_t
+  - --depth-backbone
+  - resnet18
+  - --pretrained
+  - '1'
+  - --dropout
+  - '0.3'
+  - --img-size
+  - '224'
+  - --epochs
+  - '50'
+  - --batch-size
+  - '32'
+  - --lr
+  - '0.0001'
+  - --weight-decay
+  - '0.0001'
+  - --n-val-recipes
+  - '4'
+  - --num-workers
+  - '8'
+  - --loss
+  - pmae
+  - --spec
+  - configs/experiments/swin_t_rgbd_fusion.yaml
+eval:
+  entrypoint: benchmarks/nutrition_estimation/scripts/eval.py
+  args:
+  - --seed
+  - '0'
+  - --ckpt-dir
+  - outputs/swin_t_rgbd_fusion
+  - --out-dir
+  - outputs/swin_t_rgbd_fusion/eval
+  - --crops-root
+  - /data/crops
+  - --gt
+  - configs/nutrition/camera_ready/gt_by_sample.jsonl
+  - --folds-file
+  - configs/folds_5fold.json
+  - --recipe-map
+  - configs/nutrition/camera_ready/recipe_foodcode_map.json
+  - --folds
+  - '0'
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - --n-val-recipes
+  - '4'
+notes:
+- 'Paper aggregation (scripts/verify_paper_tables.py): fixed-camera PMAE = per-fold PMAE, fold mean +/-
+  population std, read from eval/metrics.json; broad-set PMAE (per fold over the 1,259 broad captures)
+  and cross-plate CV (fixed-camera image sets) are computed from eval/predictions.csv.'
+- 'Augmentation is not passed on the command line and uses the code default, as in the paper run (train.py:
+  make_dataset augmentation=''standard'', i.e. random horizontal flip + RGB ColorJitter; literature methods:
+  --augmentation as declared in train_args).'

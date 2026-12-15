@@ -1,0 +1,88 @@
+recipe_id,dish,dish_ja,ingredient_id,ingredient_ja,food_code,food_name_ja,note
+recipe_01,Pork and Potato Stew,豚肉・ジャガイモ・ニンジン・玉ねぎ,pork,豚もも薄切り肉,11133,＜畜肉類＞ぶた [大型種肉] もも 皮下脂肪なし ゆで,"fat-on round; table has no fat-on boiled entry, lean entry used"
+recipe_01,Pork and Potato Stew,豚肉・ジャガイモ・ニンジン・玉ねぎ,potato,じゃがいも,02019,＜いも類＞じゃがいも 塊茎 水煮,
+recipe_01,Pork and Potato Stew,豚肉・ジャガイモ・ニンジン・玉ねぎ,carrot,にんじん,06215,（にんじん類） にんじん 根 皮むき ゆで,
+recipe_01,Pork and Potato Stew,豚肉・ジャガイモ・ニンジン・玉ねぎ,onion,玉ねぎ,06155,（たまねぎ類） たまねぎ りん茎 ゆで,
+recipe_02,Simmered Chicken and Daikon,お酢でやわらか 鶏もも肉と大根のうま煮,chicken_thigh,鶏もも肉,11223,＜鳥肉類＞にわとり [若鶏肉] もも 皮つき ゆで,
+recipe_02,Simmered Chicken and Daikon,お酢でやわらか 鶏もも肉と大根のうま煮,daikon,大根,06135,（だいこん類） だいこん 根 皮むき ゆで,
+recipe_02,Simmered Chicken and Daikon,お酢でやわらか 鶏もも肉と大根のうま煮,carrot,にんじん,06215,（にんじん類） にんじん 根 皮むき ゆで,
+recipe_03,Stir-Fried Pork and Vegetables,豚肉・キャベツ・にんじん・もやし・ピーマン,pork,豚もも薄切り肉,11132,＜畜肉類＞ぶた [大型種肉] もも 皮下脂肪なし 焼き,"fat-on round; table has no fat-on grilled entry, lean entry used"
+recipe_03,Stir-Fried Pork and Vegetables,豚肉・キャベツ・にんじん・もやし・ピーマン,cabbage,キャベツ,06333,（キャベツ類） キャベツ 結球葉 油いため,
+recipe_03,Stir-Fried Pork and Vegetables,豚肉・キャベツ・にんじん・もやし・ピーマン,carrot,にんじん,06345,（にんじん類） にんじん 根 皮むき 油いため,
+recipe_03,Stir-Fried Pork and Vegetables,豚肉・キャベツ・にんじん・もやし・ピーマン,bean_sprouts,もやし,06292,（もやし類） りょくとうもやし ゆで,stir-fried; boiled entry used (no stir-fried entry)
+recipe_03,Stir-Fried Pork and Vegetables,豚肉・キャベツ・にんじん・もやし・ピーマン,green_pepper,ピーマン,06246,（ピーマン類） 青ピーマン 果実 油いため,
+recipe_04,Miso-Glazed Pork with Onion,豚肉と玉ねぎのみそ炒め,pork,豚もも薄切り肉,11132,＜畜肉類＞ぶた [大型種肉] もも 皮下脂肪なし 焼き,"fat-on round; table has no fat-on grilled entry, lean entry used"
+recipe_04,Miso-Glazed Pork with Onion,豚肉と玉ねぎのみそ炒め,onion,玉ねぎ,06336,（たまねぎ類） たまねぎ りん茎 油いため,
+recipe_05,Cabbage and Ham Coleslaw,コールスロー,cabbage,キャベツ,06061,（キャベツ類） キャベツ 結球葉 生,
+recipe_05,Cabbage and Ham Coleslaw,コールスロー,carrot,にんじん,06214,（にんじん類） にんじん 根 皮むき 生,
+recipe_05,Cabbage and Ham Coleslaw,コールスロー,ham,ハム,11176,＜畜肉類＞ぶた [ハム類] ロースハム,
+recipe_05,Cabbage and Ham Coleslaw,コールスロー,corn,コーン,06180,（とうもろこし類） スイートコーン 缶詰 ホールカーネルスタイル,
+recipe_06,Mixed Rice with Chicken and Vegetables,五目炊き込みご飯,rice,米・ご飯,01088,こめ [水稲めし] 精白米 うるち米,
+recipe_06,Mixed Rice with Chicken and Vegetables,五目炊き込みご飯,chicken_thigh,鶏もも肉,11223,＜鳥肉類＞にわとり [若鶏肉] もも 皮つき ゆで,
+recipe_06,Mixed Rice with Chicken and Vegetables,五目炊き込みご飯,carrot,にんじん,06215,（にんじん類） にんじん 根 皮むき ゆで,
+recipe_06,Mixed Rice with Chicken and Vegetables,五目炊き込みご飯,shimeji,しめじ,08017,（しめじ類） ぶなしめじ ゆで,
+recipe_06,Mixed Rice with Chicken and Vegetables,五目炊き込みご飯,konjac,こんにゃく,02003,＜いも類＞こんにゃく 板こんにゃく 精粉こんにゃく,
+recipe_06,Mixed Rice with Chicken and Vegetables,五目炊き込みご飯,fried_tofu,油揚げ,04086,だいず [豆腐・油揚げ類] 油揚げ 油抜き ゆで,
+recipe_07,Stir-Fried Bok Choy with Egg,まいたけ・チンゲン菜のふんわり玉子炒め,maitake,まいたけ,08051,まいたけ 油いため,
+recipe_07,Stir-Fried Bok Choy with Egg,まいたけ・チンゲン菜のふんわり玉子炒め,qing_geng_cai,チンゲン菜,06338,チンゲンサイ 葉 油いため,
+recipe_07,Stir-Fried Bok Choy with Egg,まいたけ・チンゲン菜のふんわり玉子炒め,egg,卵,12005,鶏卵 全卵 ゆで,scrambled; boiled entry used (no fried entry)
+recipe_08,Simmered Chicken and Root Vegetables,筑前煮,chicken_thigh,鶏もも肉,11223,＜鳥肉類＞にわとり [若鶏肉] もも 皮つき ゆで,
+recipe_08,Simmered Chicken and Root Vegetables,筑前煮,carrot,にんじん,06215,（にんじん類） にんじん 根 皮むき ゆで,
+recipe_08,Simmered Chicken and Root Vegetables,筑前煮,konjac,こんにゃく,02003,＜いも類＞こんにゃく 板こんにゃく 精粉こんにゃく,
+recipe_08,Simmered Chicken and Root Vegetables,筑前煮,lotus_root,れんこん,06318,れんこん 根茎 ゆで,
+recipe_08,Simmered Chicken and Root Vegetables,筑前煮,burdock,ごぼう,06085,ごぼう 根 ゆで,
+recipe_08,Simmered Chicken and Root Vegetables,筑前煮,bamboo_shoot,たけのこ,06151,たけのこ 水煮缶詰,
+recipe_08,Simmered Chicken and Root Vegetables,筑前煮,taro,里芋,02011,＜いも類＞（さといも類） さといも 球茎 水煮,
+recipe_08,Simmered Chicken and Root Vegetables,筑前煮,snow_peas,絹さや,06021,（えんどう類） さやえんどう 若ざや ゆで,
+recipe_08,Simmered Chicken and Root Vegetables,筑前煮,shiitake,しいたけ,08040,しいたけ 生しいたけ 菌床栽培 ゆで,
+recipe_09,Spicy Glass Noodles with Pork,麻婆春雨,ground_pork,豚ひき肉,11280,＜畜肉類＞ぶた [ひき肉] 焼き,
+recipe_09,Spicy Glass Noodles with Pork,麻婆春雨,mung_bean_vermicelli,春雨,02061,＜でん粉・でん粉製品＞（でん粉製品） はるさめ 緑豆はるさめ ゆで,
+recipe_09,Spicy Glass Noodles with Pork,麻婆春雨,garlic_chives,にら,06344,（にら類） にら 葉 油いため,
+recipe_09,Spicy Glass Noodles with Pork,麻婆春雨,long_negi,長ねぎ,06351,（ねぎ類） 根深ねぎ 葉 軟白 油いため,
+recipe_10,Steamed Rice,白米・ご飯,rice,白米・ご飯,01088,こめ [水稲めし] 精白米 うるち米,
+recipe_11,Salt-Grilled Salmon,焼き鮭,salmon_flesh,鮭の身,10136,＜魚類＞（さけ・ます類） しろさけ 焼き,
+recipe_11,Salt-Grilled Salmon,焼き鮭,salmon_skin,鮭の皮,10136,＜魚類＞（さけ・ます類） しろさけ 焼き,skin; same code as the flesh (no skin entry); zero mass in the labels
+recipe_12,Sweet-and-Sour Chicken with Pumpkin,ささみとかぼちゃの甘酢炒め,chicken_tenderloin,ささみ,11228,＜鳥肉類＞にわとり [若鶏肉] ささ身 焼き,
+recipe_12,Sweet-and-Sour Chicken with Pumpkin,ささみとかぼちゃの甘酢炒め,pumpkin,かぼちゃ,06332,（かぼちゃ類） 西洋かぼちゃ 果実 焼き,
+recipe_12,Sweet-and-Sour Chicken with Pumpkin,ささみとかぼちゃの甘酢炒め,shimeji,しめじ,08046,（しめじ類） ぶなしめじ 油いため,
+recipe_13,Stir-Fried Eggplant with Tuna,ナスとツナの和え物,eggplant,なす,06192,（なす類） なす 果実 ゆで,
+recipe_13,Stir-Fried Eggplant with Tuna,ナスとツナの和え物,canned_tuna,ツナ油漬け・油切り後,10263,＜魚類＞（まぐろ類） 缶詰 油漬 フレーク ライト,
+recipe_14,Simmered Beef and Tofu,すき煮,beef,牛肉,11269,＜畜肉類＞うし [輸入牛肉] リブロース 脂身つき ゆで,"sliced beef, cut and origin unspecified; imported rib loin, boiled"
+recipe_14,Simmered Beef and Tofu,すき煮,firm_tofu,木綿豆腐,04032,だいず [豆腐・油揚げ類] 木綿豆腐,
+recipe_14,Simmered Beef and Tofu,すき煮,onion,玉ねぎ,06155,（たまねぎ類） たまねぎ りん茎 ゆで,
+recipe_14,Simmered Beef and Tofu,すき煮,shirataki,しらたき,02005,＜いも類＞こんにゃく しらたき,
+recipe_15,Lettuce and Tomato Salad,ミニトマトとレタスのサラダ,mini_tomato,ミニトマト,06183,（トマト類） ミニトマト 果実 生,
+recipe_15,Lettuce and Tomato Salad,ミニトマトとレタスのサラダ,lettuce,レタス,06312,（レタス類） レタス 土耕栽培 結球葉 生,
+recipe_16,Simmered Yellowtail and Daikon,ぶり大根,daikon,大根・皮むき,06135,（だいこん類） だいこん 根 皮むき ゆで,
+recipe_16,Simmered Yellowtail and Daikon,ぶり大根,yellowtail,ぶり・熱湯処理後,10242,＜魚類＞ぶり 成魚 焼き,simmered; grilled entry used (no simmered entry)
+recipe_17,Stir-Fried Seafood and Cabbage,キャベツとシーフードのオイル蒸し,shrimp,エビ（解凍後）,10328,＜えび・かに類＞（えび類） しばえび 生,frozen seafood mix; species approximated (shiba shrimp)
+recipe_17,Stir-Fried Seafood and Cabbage,キャベツとシーフードのオイル蒸し,scallop,貝・ホタテ（解凍後）,10312,＜貝類＞ほたてがい 水煮,
+recipe_17,Stir-Fried Seafood and Cabbage,キャベツとシーフードのオイル蒸し,squid,イカ（解凍後）,10342,＜いか・たこ類＞（いか類） あかいか 生,frozen seafood mix; species approximated (neon flying squid)
+recipe_17,Stir-Fried Seafood and Cabbage,キャベツとシーフードのオイル蒸し,cabbage,キャベツ（ざく切り）,06062,（キャベツ類） キャベツ 結球葉 ゆで,
+recipe_18,Chicken and Broccoli Sesame Salad,鶏むね肉と彩野菜のレンジ蒸し,chicken_breast,鶏むね肉,11288,＜鳥肉類＞にわとり [若鶏肉] むね 皮なし 焼き,microwave-steamed; grilled entry used (no steamed entry)
+recipe_18,Chicken and Broccoli Sesame Salad,鶏むね肉と彩野菜のレンジ蒸し,onion,玉ねぎ,06155,（たまねぎ類） たまねぎ りん茎 ゆで,
+recipe_18,Chicken and Broccoli Sesame Salad,鶏むね肉と彩野菜のレンジ蒸し,carrot,にんじん,06215,（にんじん類） にんじん 根 皮むき ゆで,
+recipe_18,Chicken and Broccoli Sesame Salad,鶏むね肉と彩野菜のレンジ蒸し,broccoli,ブロッコリー,06264,ブロッコリー 花序 ゆで,
+recipe_19,Pumpkin and Sweet Potato Salad,三種野菜とベーコンの炒め物（炒りごまなし）,sweet_potato,さつまいも,02008,＜いも類＞（さつまいも類）さつまいも 塊根 皮むき 焼き,
+recipe_19,Pumpkin and Sweet Potato Salad,三種野菜とベーコンの炒め物（炒りごまなし）,pumpkin,かぼちゃ（解凍後）,06332,（かぼちゃ類） 西洋かぼちゃ 果実 焼き,
+recipe_19,Pumpkin and Sweet Potato Salad,三種野菜とベーコンの炒め物（炒りごまなし）,broccoli,ブロッコリー（解凍後）,06264,ブロッコリー 花序 ゆで,stir-fried; boiled entry used (no stir-fried entry)
+recipe_19,Pumpkin and Sweet Potato Salad,三種野菜とベーコンの炒め物（炒りごまなし）,bacon,ベーコン,11183,＜畜肉類＞ぶた [ベーコン類] ベーコン,
+recipe_19,Pumpkin and Sweet Potato Salad,三種野菜とベーコンの炒め物（炒りごまなし）,white_sesame,白いりごま,05018,ごま いり,zero mass in the labels
+recipe_20,Pork and Vegetable Curry,カレーソース（ご飯なし）,pork_belly,豚バラ肉,11277,＜畜肉類＞ぶた [大型種肉] ばら 脂身つき 焼き,simmered in curry; grilled entry used (no boiled belly entry)
+recipe_20,Pork and Vegetable Curry,カレーソース（ご飯なし）,carrot,にんじん,06215,（にんじん類） にんじん 根 皮むき ゆで,
+recipe_20,Pork and Vegetable Curry,カレーソース（ご飯なし）,onion,玉ねぎ,06155,（たまねぎ類） たまねぎ りん茎 ゆで,
+recipe_20,Pork and Vegetable Curry,カレーソース（ご飯なし）,potato,じゃがいも,02019,＜いも類＞じゃがいも 塊茎 水煮,
+recipe_21,Octopus and Cucumber Vinegar Salad,きゅうりの酢の物,cucumber,きゅうり（塩もみ後）,06065,きゅうり 果実 生,
+recipe_21,Octopus and Cucumber Vinegar Salad,きゅうりの酢の物,wakame,わかめ（戻し後）,09041,わかめ 乾燥わかめ 素干し 水戻し,
+recipe_21,Octopus and Cucumber Vinegar Salad,きゅうりの酢の物,octopus,たこ（茹で・水切り後）,10362,＜いか・たこ類＞（たこ類） まだこ ゆで,
+recipe_22,Seasoned Spinach,ほうれん草のお浸し,spinach,ほうれん草（熱湯後）,06268,ほうれんそう 葉 通年平均 ゆで,
+recipe_23,Mackerel and Tomato Stew,サバ缶で簡単 トマト煮,mackerel_canned,サバ（固形分）,10164,＜魚類＞（さば類） 缶詰 水煮,
+recipe_23,Mackerel and Tomato Stew,サバ缶で簡単 トマト煮,onion,玉ねぎ,06155,（たまねぎ類） たまねぎ りん茎 ゆで,
+recipe_23,Mackerel and Tomato Stew,サバ缶で簡単 トマト煮,zucchini,ズッキーニ,06116,ズッキーニ 果実 生,stewed; raw entry used (no boiled entry)
+recipe_23,Mackerel and Tomato Stew,サバ缶で簡単 トマト煮,canned_tomato,ホールトマト缶,06184,（トマト類） 缶詰 ホール 食塩無添加,
+recipe_24,Beef and Asparagus Stir-Fry,玉ねぎと牛肉のオイスターソース炒め,beef,牛もも薄切り肉,11270,＜畜肉類＞うし [輸入牛肉] もも 皮下脂肪なし 焼き,round; origin not recorded (domestic 245 vs imported 253 kcal/100 g)
+recipe_24,Beef and Asparagus Stir-Fry,玉ねぎと牛肉のオイスターソース炒め,onion,玉ねぎ,06336,（たまねぎ類） たまねぎ りん茎 油いため,
+recipe_24,Beef and Asparagus Stir-Fry,玉ねぎと牛肉のオイスターソース炒め,asparagus,アスパラガス（ゆで後）,06008,アスパラガス 若茎 ゆで,
+recipe_25,Bean Sprout and Greens Namul,小松菜と人参の丸鶏ナムル,komatsuna,小松菜,06087,こまつな 葉 ゆで,
+recipe_25,Bean Sprout and Greens Namul,小松菜と人参の丸鶏ナムル,carrot,にんじん,06215,（にんじん類） にんじん 根 皮むき ゆで,
+recipe_25,Bean Sprout and Greens Namul,小松菜と人参の丸鶏ナムル,bean_sprouts,もやし,06292,（もやし類） りょくとうもやし ゆで,

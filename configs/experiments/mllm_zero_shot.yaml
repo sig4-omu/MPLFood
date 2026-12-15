@@ -1,0 +1,90 @@
+# Zero-shot MLLM inference of Table 3: a record of the conditions. Run with scripts/reproduce_table3.sh.
+# Recorded run outputs: results/mllm_zero_shot/.
+experiment_name: zero-shot MLLM inference (Table 3)
+
+purpose: >-
+  Zero-shot food-mass and energy prediction of three MLLMs under four prompting
+  conditions. The menu prompts name the dish, its main ingredients and its
+  seasonings.
+
+fixed_conditions:
+  labels: configs/nutrition/camera_ready/labels_by_capture.jsonl
+  source_manifest: configs/mllm_manifests/manifest_menu_without_seasonings/inference_manifest.jsonl
+  output_manifest: configs/mllm_manifests/manifest/inference_manifest.jsonl
+  output_manifest_sha256: 4111cd732729c6abca9ebd31cab0ff62bfdc82edb166c5578b59478a35790ef7
+  samples: 1585
+  inference_rows: 6340
+  prompt_conditions:
+    - no_prior
+    - menu_only
+    - volume_only
+    - menu_volume
+  subset_counts:
+    uniform_leftover_fixed: 600
+    uniform_leftover_noisy: 495
+    ingredient_removed: 164
+    ingredient_only: 326
+  decoding:
+    temperature: 0
+    max_new_tokens: 128
+    max_retries: 2
+  image_input: plate-cropped RGB
+  volume_prior: configs/mllm_manifests/manifest_menu_without_seasonings/volume_prior.jsonl (same values in both manifests)
+
+menu_update:
+  applies_to:
+    - menu_only
+    - menu_volume
+  policy: >-
+    Provide the original recipe's main ingredient names and the names of all
+    audited seasonings and cooking ingredients. Exclude water, slurry water,
+    and other non-nutritive process water. Deduplicate repeated uses of the
+    same seasoning. Do not provide weights, ratios, food codes, nutrient
+    values, remaining mass, or target values.
+  rationale: >-
+    The evaluated image depicts the complete cooked dish, including
+    seasonings. Naming those ingredients aligns the menu condition with the
+    total-dish target while avoiding direct target leakage.
+  invariant: >-
+    Preserve sample_id, image_path, prior cell, volume value, ordering, and
+    total row count. Only the menu line changes in menu_only and menu_volume;
+    no_prior and volume_only prompts remain unchanged.
+
+models:
+  - name: Qwen3.5-27B
+    model_id: Qwen/Qwen3.5-27B
+    family: Qwen
+    backend: auto
+    language_quantization: 4bit_nf4
+    vision_dtype: bf16
+    output_head: quantized_with_language_backbone
+  - name: InternVL3.5-38B-Instruct
+    model_id: OpenGVLab/InternVL3_5-38B-Instruct
+    family: InternVL
+    backend: internvl_chat
+    language_quantization: 4bit_nf4
+    vision_dtype: bf16
+    output_head: quantized_with_language_backbone
+  - name: Gemma-4-31B-it
+    model_id: google/gemma-4-31B-it
+    family: Gemma
+    backend: auto
+    language_quantization: 4bit_nf4
+    vision_dtype: bf16
+    output_head: bf16
+
+outputs:
+  root: outputs
+  run_directories:
+    Qwen3.5-27B: outputs/mllm_qwen27b
+    InternVL3.5-38B-Instruct: outputs/mllm_internvl38b
+    Gemma-4-31B-it: outputs/mllm_gemma31b
+  allow_overwrite: false
+
+notes:
+  - "Launcher: scripts/reproduce_table3.sh."
+  - The same frozen manifest is used for all three model families.
+  - The audited menu listing is stored in configs/mllm_manifests/manifest/menu_audit.json.
+  - The 164 ingredient-removal captures of the broad set are scored from an earlier run on
+    configs/mllm_manifests/manifest_menu_without_seasonings/ (results/mllm_zero_shot/*/predictions_menu_without_seasonings.jsonl;
+    supplementary Sec. C).

@@ -1,0 +1,37 @@
+# Provenance for the nutrition GT. Pin the exact composition source and the
+# component keys, so remaining_* targets are reproducible and comparable.
+
+composition_table:
+  name: Japanese Food Composition Table (八訂 / 2020-style component keys)
+  file: /data/nut_db/foods_en_ja_full_search_density_with_ingredient_search.jsonl
+  source_dir: ${NUT_DB_DIR}   # host dir, mounted read-only at /data/nut_db
+  sha256: 9564fe25e2cc92cf91ab7dfff112245f2c4bbadb66e96d706cd1e17b6b0e12f5
+  per: 100g
+
+# Which composition component maps to each nutrition estimation target (Nutrition5k-aligned).
+component_keys:
+  calories_kcal: ENERC_KCAL          # components.basic
+  protein_g:     PROT-               # components.protein  (reference-nitrogen protein)
+  fat_g:         FAT-                # components.lipid    (total lipid)
+  carbohydrate_g: CHOCDF-            # components.carbohydrate (by difference)
+  mass_g: measured                   # remaining mass is measured, not from the table
+
+nutrition_basis: cooked_food_code    # captures are post-cooking
+recipe_foodcode_map: configs/nutrition/camera_ready/recipe_foodcode_map.json   # camera-ready labels
+food_codes: configs/nutrition/FOOD_CODES.md                                   # readable list
+seasonings: camera_ready/seasoning_recipe_ratio_spec.json   # estimated for the residual mass of each dish and added to the labels
+
+gt_method: configs/nutrition/gt_build_method.md
+weight_method: configs/nutrition/ingredient_weight_method.md
+ingredient_weight_method_note: >
+  GT uses directly-measured ingredient weights (no nominal 100/75/50/25 ratios,
+  no density). ingredient_only is the broth-free primary source; uniform_removed /
+  ingredient_removed / singledish are derived and tagged (method + notes). Negatives
+  from clinging broth / sticky food are reconciled against the plate total, else
+  clamped to 0 — always recorded, never hidden.
+
+notes: >
+  Single-ingredient dishes (recipe_10 rice, recipe_11 salmon, recipe_22 spinach)
+  have no ingredient_only by design; their weight comes from the plate-included
+  total. Three salmon captures without a recorded weight (plate_d/f at 075, plate_b at 050) take the
+  cross-plate food mass of their image set.
